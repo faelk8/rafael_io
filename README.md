@@ -169,4 +169,4 @@ Edite os cartões pessoais em `personalProjects`, no `profile.js`, e o relato di
 
 As seções de projetos profissionais, pessoais, Laboratório / Estudo de Caso e GitHub mostram até quatro cartões por página, com os controles Anterior e Próxima quando há mais projetos. Cada seção tem paginação independente.
 
-Edite `laboratoryProjects` em `profile.js` para cadastrar experimentos. O relato do RaceStream Lab fica em `projetos/laboratorio/racestream-lab.html`.
+Edite `laboratoryProjects` em `profile.js` para cadastrar experimentos. Cada laboratório tem seu relato em `projetos/laboratorio/`.

@@ -2297,6 +2297,178 @@ window.SITE_TRANSLATIONS = {
     "AWS Certified SysOps Administrator course",
     "Curso AWS Certified SysOps Administrator"
   ],
+  "Laboratório local que coleta dados climáticos históricos e os transforma, com Spark, em indicadores diários e móveis de temperatura e precipitação.": [
+    "Local laboratory that collects historical climate data and uses Spark to turn it into daily and moving indicators of temperature and precipitation.",
+    "Laboratorio local que recopila datos climáticos históricos y los transforma, con Spark, en indicadores diarios y móviles de temperatura y precipitación."
+  ],
+  "Dados climáticos parecem simples até surgirem horas ausentes, unidades diferentes, correções da fonte e cidades em fusos horários distintos. O ClimateWatch é um laboratório para estudar como tratar essas situações sem perder a origem de cada informação.": [
+    "Climate data looks simple until missing hours, different units, source corrections, and cities in different time zones show up. ClimateWatch is a laboratory for studying how to handle these situations without losing the origin of each piece of information.",
+    "Los datos climáticos parecen simples hasta que aparecen horas ausentes, unidades diferentes, correcciones de la fuente y ciudades en zonas horarias distintas. ClimateWatch es un laboratorio para estudiar cómo tratar estas situaciones sin perder el origen de cada información."
+  ],
+  "Como os dados fluem": [
+    "How the data flows",
+    "Cómo fluyen los datos"
+  ],
+  "A coleta consulta a API da Open-Meteo para São Paulo, Recife e Manaus somente quando eu a inicio. Cada resposta é guardada como foi recebida, com um hash SHA-256 e um registro de proveniência.": [
+    "Collection queries the Open-Meteo API for São Paulo, Recife, and Manaus only when I start it. Each response is stored as received, with a SHA-256 hash and a provenance record.",
+    "La recopilación consulta la API de Open-Meteo para São Paulo, Recife y Manaos solo cuando yo la inicio. Cada respuesta se guarda tal como se recibió, con un hash SHA-256 y un registro de procedencia."
+  ],
+  "O Spark Declarative Pipelines lê esses arquivos sem acessar a internet e monta três camadas:": [
+    "Spark Declarative Pipelines reads these files without accessing the internet and builds three layers:",
+    "Spark Declarative Pipelines lee estos archivos sin acceder a internet y construye tres capas:"
+  ],
+  "Bronze: os dados originais e sua proveniência.": [
+    "Bronze: the original data and its provenance.",
+    "Bronze: los datos originales y su procedencia."
+  ],
+  "Silver: uma linha por hora, com unidades convertidas, revisões resolvidas e linhas rejeitadas separadas com o motivo.": [
+    "Silver: one row per hour, with converted units, resolved revisions, and rejected rows kept apart with the reason.",
+    "Silver: una fila por hora, con unidades convertidas, revisiones resueltas y filas rechazadas separadas con su motivo."
+  ],
+  "Gold: resumo diário, janela móvel de 24 horas e ranking dos dias completos.": [
+    "Gold: daily summary, 24-hour moving window, and a ranking of complete days.",
+    "Gold: resumen diario, ventana móvil de 24 horas y clasificación de los días completos."
+  ],
+  "Um painel local consulta a camada Gold, com filtros por cidade e período.": [
+    "A local dashboard queries the Gold layer, with filters by city and period.",
+    "Un panel local consulta la capa Gold, con filtros por ciudad y período."
+  ],
+  "Decisões que orientam o projeto": [
+    "Decisions that guide the project",
+    "Decisiones que orientan el proyecto"
+  ],
+  "Escolhi o processamento em lote e registrei o motivo em um ADR: a fonte oferece consultas históricas, e o Kafka traria mais operação sem uma necessidade real de baixa latência.": [
+    "I chose batch processing and recorded the reason in an ADR: the source offers historical queries, and Kafka would bring more operational work without a real need for low latency.",
+    "Elegí el procesamiento por lotes y registré el motivo en un ADR: la fuente ofrece consultas históricas, y Kafka añadiría más operación sin una necesidad real de baja latencia."
+  ],
+  "São Paulo e Manaus estão em fusos diferentes. Por isso, cada registro guarda o horário local e o horário em UTC, uma referência única para todas as cidades. O total do dia é calculado da meia-noite à meia-noite no horário de cada cidade.": [
+    "São Paulo and Manaus are in different time zones. Each record therefore keeps both the local time and the time in UTC, a single reference for all cities. The daily total is calculated from midnight to midnight in each city’s local time.",
+    "São Paulo y Manaos están en zonas horarias diferentes. Por eso, cada registro guarda la hora local y la hora en UTC, una referencia única para todas las ciudades. El total del día se calcula de medianoche a medianoche en la hora local de cada ciudad."
+  ],
+  "Resultados e limites": [
+    "Results and limits",
+    "Resultados y límites"
+  ],
+  "O laboratório pode ser reprocessado a partir dos arquivos guardados e tem uma demonstração que funciona sem internet, com dados sintéticos. Os indicadores mostram quantas horas foram observadas, para que uma lacuna não pareça falta de chuva.": [
+    "The laboratory can be reprocessed from the stored files and has a demo that works offline with synthetic data. The indicators show how many hours were observed, so a gap does not look like a lack of rain.",
+    "El laboratorio puede reprocesarse a partir de los archivos guardados y tiene una demostración que funciona sin internet, con datos sintéticos. Los indicadores muestran cuántas horas se observaron, para que un vacío no parezca falta de lluvia."
+  ],
+  "É um projeto de estudo com dados históricos. Ele não faz previsão do tempo nem emite alertas oficiais.": [
+    "It is a study project with historical data. It does not forecast the weather or issue official alerts.",
+    "Es un proyecto de estudio con datos históricos. No hace pronósticos del tiempo ni emite alertas oficiales."
+  ],
+  "Laboratório de engenharia de dados com pagamentos fictícios, do Kafka ao dashboard, em que cada resultado pode ser reproduzido e conferido.": [
+    "Data engineering laboratory with fictitious payments, from Kafka to the dashboard, where every result can be reproduced and checked.",
+    "Laboratorio de ingeniería de datos con pagos ficticios, de Kafka al dashboard, en el que cada resultado puede reproducirse y comprobarse."
+  ],
+  "Como ter certeza de que nenhum evento se perdeu ou foi alterado no caminho entre o Kafka e o dashboard? O PixGuard AI estuda essa pergunta com pagamentos sintéticos: o mesmo lote passa por dois caminhos, e os resultados precisam ser iguais.": [
+    "How can you be sure that no event was lost or changed on the way from Kafka to the dashboard? PixGuard AI studies this question with synthetic payments: the same batch goes through two paths, and the results must match.",
+    "¿Cómo tener la certeza de que ningún evento se perdió o cambió en el camino entre Kafka y el dashboard? PixGuard AI estudia esta pregunta con pagos sintéticos: el mismo lote pasa por dos caminos y los resultados deben ser iguales."
+  ],
+  "Um gerador cria 100.000 eventos, sempre os mesmos para a mesma configuração. O lote é publicado no Kafka, e a captura congela uma faixa exata de offsets em um arquivo.": [
+    "A generator creates 100,000 events, always the same for the same configuration. The batch is published to Kafka, and the capture freezes an exact range of offsets into a file.",
+    "Un generador crea 100.000 eventos, siempre los mismos para la misma configuración. El lote se publica en Kafka y la captura congela un rango exacto de offsets en un archivo."
+  ],
+  "O Spark processa esse arquivo e também o original, que não passou pelo Kafka. Nos dois casos, a Bronze preserva as linhas recebidas, a Silver mantém eventos válidos e únicos e a Gold agrega contagens e valores. Um painel em Streamlit mostra cada etapa.": [
+    "Spark processes this file as well as the original, which did not go through Kafka. In both cases, Bronze preserves the rows received, Silver keeps valid and unique events, and Gold aggregates counts and amounts. A Streamlit dashboard shows each step.",
+    "Spark procesa ese archivo y también el original, que no pasó por Kafka. En ambos casos, Bronze conserva las filas recibidas, Silver mantiene eventos válidos y únicos y Gold agrega recuentos e importes. Un panel en Streamlit muestra cada etapa."
+  ],
+  "Uma regra avaliada sem ver a resposta": [
+    "A rule evaluated without seeing the answer",
+    "Una regla evaluada sin ver la respuesta"
+  ],
+  "Uma regra didática sinaliza pagamentos a partir de R$ 10.000,00. Ela recebe apenas o identificador e o valor do evento. As previsões são gravadas antes da comparação com a resposta do simulador, para evitar o vazamento do alvo.": [
+    "A teaching rule flags payments of R$ 10,000.00 or more. It receives only the event’s identifier and amount. Predictions are saved before being compared with the simulator’s answer, to avoid target leakage.",
+    "Una regla didáctica señala los pagos a partir de R$ 10.000,00. Recibe solo el identificador y el importe del evento. Las predicciones se guardan antes de compararlas con la respuesta del simulador, para evitar la fuga del objetivo."
+  ],
+  "Os dois caminhos produziram os mesmos 100.000 eventos na Silver, 3.269 grupos na Gold e a mesma soma de valores. Um único comando executa o fluxo inteiro em contêineres e termina com erro se os resultados divergirem.": [
+    "Both paths produced the same 100,000 events in Silver, 3,269 groups in Gold, and the same total amount. A single command runs the entire flow in containers and ends with an error if the results differ.",
+    "Los dos caminos produjeron los mismos 100.000 eventos en Silver, 3.269 grupos en Gold y la misma suma de importes. Un único comando ejecuta todo el flujo en contenedores y termina con error si los resultados difieren."
+  ],
+  "Todos os dados são fictícios. A regra acerta porque o simulador separa as faixas de valor de propósito, o que não mede a capacidade de detectar fraudes reais. Apesar do nome, o projeto não usa modelos de machine learning.": [
+    "All data is fictitious. The rule gets it right because the simulator separates the amount ranges on purpose, which does not measure the ability to detect real fraud. Despite its name, the project does not use machine learning models.",
+    "Todos los datos son ficticios. La regla acierta porque el simulador separa los rangos de importe a propósito, lo que no mide la capacidad de detectar fraudes reales. A pesar del nombre, el proyecto no usa modelos de machine learning."
+  ],
+  "CDC com Kafka e Debezium": [
+    "CDC with Kafka and Debezium",
+    "CDC con Kafka y Debezium"
+  ],
+  "CDC com Kafka e Debezium · Rafael Batista": [
+    "CDC with Kafka and Debezium · Rafael Batista",
+    "CDC con Kafka y Debezium · Rafael Batista"
+  ],
+  "Laboratório que captura as mudanças de um PostgreSQL com Debezium e as distribui, pelo Kafka, para Parquet, Apache Iceberg e outro PostgreSQL.": [
+    "Laboratory that captures changes from a PostgreSQL database with Debezium and distributes them through Kafka to Parquet, Apache Iceberg, and another PostgreSQL database.",
+    "Laboratorio que captura los cambios de un PostgreSQL con Debezium y los distribuye, mediante Kafka, a Parquet, Apache Iceberg y otro PostgreSQL."
+  ],
+  "Copiar tabelas inteiras para acompanhar um banco de dados é lento e perde o que aconteceu entre uma cópia e outra. A captura de mudanças, ou CDC, registra cada inclusão, alteração e exclusão. Este laboratório mostra o caminho completo dessas mudanças até três destinos diferentes.": [
+    "Copying entire tables to keep up with a database is slow and misses what happened between one copy and the next. Change data capture, or CDC, records every insert, update, and delete. This laboratory shows the complete path of these changes to three different destinations.",
+    "Copiar tablas enteras para seguir una base de datos es lento y pierde lo que ocurrió entre una copia y otra. La captura de cambios, o CDC, registra cada inserción, modificación y eliminación. Este laboratorio muestra el camino completo de esos cambios hasta tres destinos diferentes."
+  ],
+  "A origem é uma loja fictícia com clientes, produtos, pedidos, itens e pagamentos. O Debezium lê o conteúdo inicial, continua acompanhando o log do PostgreSQL e publica cada mudança em tópicos do Kafka. A partir daí, três conectores gravam os destinos:": [
+    "The source is a fictitious store with customers, products, orders, items, and payments. Debezium reads the initial content, keeps following the PostgreSQL log, and publishes each change to Kafka topics. From there, three connectors write to the destinations:",
+    "El origen es una tienda ficticia con clientes, productos, pedidos, artículos y pagos. Debezium lee el contenido inicial, sigue el log de PostgreSQL y publica cada cambio en topics de Kafka. A partir de ahí, tres conectores escriben en los destinos:"
+  ],
+  "Parquet no MinIO: histórico de eventos, com um arquivo por tabela e dia.": [
+    "Parquet on MinIO: event history, with one file per table and day.",
+    "Parquet en MinIO: histórico de eventos, con un archivo por tabla y día."
+  ],
+  "Apache Iceberg: histórico em tabelas com partição diária e snapshots.": [
+    "Apache Iceberg: history in tables with daily partitioning and snapshots.",
+    "Apache Iceberg: histórico en tablas con partición diaria y snapshots."
+  ],
+  "PostgreSQL de destino: espelho com o estado atual da origem.": [
+    "Destination PostgreSQL: a mirror with the current state of the source.",
+    "PostgreSQL de destino: espejo con el estado actual del origen."
+  ],
+  "Conectores próprios em Java": [
+    "Custom connectors in Java",
+    "Conectores propios en Java"
+  ],
+  "A gravação nos três destinos é feita por um plugin Java próprio, executado no Kafka Connect. As conexões são descritas em arquivos JSON e ativadas uma a uma com scripts em Python, o que permite observar cada parte separadamente. O Redpanda Console mostra os tópicos e o estado dos conectores.": [
+    "Writing to the three destinations is handled by a custom Java plugin running on Kafka Connect. Connections are described in JSON files and activated one by one with Python scripts, which makes it possible to observe each part separately. Redpanda Console shows the topics and the state of the connectors.",
+    "La escritura en los tres destinos la realiza un plugin propio en Java, ejecutado en Kafka Connect. Las conexiones se describen en archivos JSON y se activan una a una con scripts en Python, lo que permite observar cada parte por separado. Redpanda Console muestra los topics y el estado de los conectores."
+  ],
+  "A carga padrão gera 10.000 pedidos e 41.184 linhas no total. Um script compara os eventos do Kafka com o conteúdo de cada destino, procura duplicidades e confere se o espelho é igual à origem.": [
+    "The default load generates 10,000 orders and 41,184 rows in total. A script compares the Kafka events with the content of each destination, looks for duplicates, and checks that the mirror matches the source.",
+    "La carga predeterminada genera 10.000 pedidos y 41.184 filas en total. Un script compara los eventos de Kafka con el contenido de cada destino, busca duplicados y comprueba que el espejo sea igual al origen."
+  ],
+  "O ambiente é local e feito para estudo. Ele tem dois brokers, mas um único controlador, por isso não oferece alta disponibilidade, e os conectores atendem apenas às cinco tabelas do exemplo.": [
+    "The environment is local and built for study. It has two brokers but a single controller, so it does not provide high availability, and the connectors only support the five tables in the example.",
+    "El entorno es local y está hecho para estudiar. Tiene dos brokers, pero un único controlador, por lo que no ofrece alta disponibilidad, y los conectores solo admiten las cinco tablas del ejemplo."
+  ],
+  "Laboratório que transforma a pesquisa de preços de combustíveis da ANP em indicadores semanais e mensais por município, estado e produto.": [
+    "Laboratory that turns the ANP fuel price survey in Brazil into weekly and monthly indicators by municipality, state, and product.",
+    "Laboratorio que transforma la encuesta de precios de combustibles de la ANP, en Brasil, en indicadores semanales y mensuales por municipio, estado y producto."
+  ],
+  "A ANP publica a pesquisa de preços de combustíveis em arquivos com períodos e formatos diferentes. Uma média isolada também pode enganar quando poucos postos foram visitados. O Fuel Intelligence organiza esses dados e mostra quantas coletas sustentam cada indicador.": [
+    "ANP, Brazil’s fuel regulator, publishes its price survey in files with different periods and formats. An isolated average can also mislead when few stations were visited. Fuel Intelligence organizes this data and shows how many price records support each indicator.",
+    "La ANP, el regulador de combustibles de Brasil, publica su encuesta de precios en archivos con períodos y formatos diferentes. Un promedio aislado también puede engañar cuando se visitaron pocas estaciones. Fuel Intelligence organiza estos datos y muestra cuántos registros respaldan cada indicador."
+  ],
+  "Uma ferramenta de linha de comando encontra os arquivos no catálogo da ANP, guarda os originais com hash SHA-256 e prepara um formato único. O Spark Declarative Pipelines organiza os dados em Bronze, Silver e Gold, com uma quarentena para datas e preços inválidos.": [
+    "A command-line tool finds the files in the ANP catalog, stores the originals with a SHA-256 hash, and prepares a single format. Spark Declarative Pipelines organizes the data into Bronze, Silver, and Gold, with a quarantine for invalid dates and prices.",
+    "Una herramienta de línea de comandos encuentra los archivos en el catálogo de la ANP, guarda los originales con hash SHA-256 y prepara un formato único. Spark Declarative Pipelines organiza los datos en Bronze, Silver y Gold, con una cuarentena para fechas y precios no válidos."
+  ],
+  "Um job em PySpark reaproveita as mesmas consultas SQL e gera o arquivo usado pelo painel em Streamlit.": [
+    "A PySpark job reuses the same SQL queries and generates the file used by the Streamlit dashboard.",
+    "Un job en PySpark reutiliza las mismas consultas SQL y genera el archivo que usa el panel en Streamlit."
+  ],
+  "O que o painel permite explorar": [
+    "What the dashboard lets you explore",
+    "Qué permite explorar el panel"
+  ],
+  "O painel apresenta média, mediana, percentis, mínimo, máximo e variação entre períodos, por semana ou por mês, e compara até seis localidades. Por padrão, só aparecem grupos com pelo menos cinco observações.": [
+    "The dashboard shows average, median, percentiles, minimum, maximum, and change between periods, by week or month, and compares up to six locations. By default, only groups with at least five observations appear.",
+    "El panel presenta media, mediana, percentiles, mínimo, máximo y variación entre períodos, por semana o por mes, y compara hasta seis localidades. Por defecto, solo aparecen grupos con al menos cinco observaciones."
+  ],
+  "Com dados reais do segundo semestre de 2024 e de janeiro de 2025, o pipeline processou 467.891 linhas e gerou 52.005 grupos semanais e 12.357 mensais. A suíte de 34 testes passou, com 83% de cobertura.": [
+    "With real data from the second half of 2024 and January 2025, the pipeline processed 467,891 rows and generated 52,005 weekly and 12,357 monthly groups. The suite of 34 tests passed, with 83% coverage.",
+    "Con datos reales del segundo semestre de 2024 y de enero de 2025, el pipeline procesó 467.891 filas y generó 52.005 grupos semanales y 12.357 mensuales. La suite de 34 pruebas se superó, con un 83 % de cobertura."
+  ],
+  "Os valores descrevem a amostra da pesquisa, e não todos os postos do país. O projeto analisa o histórico e não faz previsão de preços.": [
+    "The values describe the survey sample, not every station in the country. The project analyzes historical data and does not forecast prices.",
+    "Los valores describen la muestra de la encuesta, no todas las estaciones del país. El proyecto analiza el histórico y no pronostica precios."
+  ],
   "A API, feita em Flask, consulta o Amazon Redshift e entrega os resultados para os dashboards, construídos com HTML, CSS e JavaScript.": [
     "The API, built with Flask, queries Amazon Redshift and delivers the results to the dashboards, built with HTML, CSS, and JavaScript.",
     "La API, hecha con Flask, consulta Amazon Redshift y entrega los resultados a los dashboards, construidos con HTML, CSS y JavaScript."

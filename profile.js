@@ -256,8 +256,36 @@ window.PROFILE = {
             "TypeScript",
             "Docker Compose"
         ]
-    }
-],
+    },
+    {
+      slug: 'climatewatch',
+      name: 'ClimateWatch',
+      description: 'Laboratório local que coleta dados climáticos históricos e os transforma, com Spark, em indicadores diários e móveis de temperatura e precipitação.',
+      page: 'projetos/laboratorio/climatewatch.html',
+      tags: ['Python', 'Apache Spark', 'Spark Declarative Pipelines', 'SQL', 'Docker Compose', 'Open-Meteo'],
+    },
+    {
+      slug: 'pixguard-ai',
+      name: 'PixGuard AI',
+      description: 'Laboratório de engenharia de dados com pagamentos fictícios, do Kafka ao dashboard, em que cada resultado pode ser reproduzido e conferido.',
+      page: 'projetos/laboratorio/pixguard-ai.html',
+      tags: ['Python', 'Apache Kafka', 'Apache Spark', 'Spark Declarative Pipelines', 'Parquet', 'Streamlit', 'Redpanda Console', 'Docker Compose'],
+    },
+    {
+      slug: 'cdc-kafka-debezium',
+      name: 'CDC com Kafka e Debezium',
+      description: 'Laboratório que captura as mudanças de um PostgreSQL com Debezium e as distribui, pelo Kafka, para Parquet, Apache Iceberg e outro PostgreSQL.',
+      page: 'projetos/laboratorio/cdc-kafka-debezium.html',
+      tags: ['Apache Kafka', 'Debezium', 'Kafka Connect', 'PostgreSQL', 'Apache Iceberg', 'Parquet', 'MinIO', 'Java', 'Python', 'Docker Compose'],
+    },
+    {
+      slug: 'fuel-intelligence',
+      name: 'Fuel Intelligence',
+      description: 'Laboratório que transforma a pesquisa de preços de combustíveis da ANP em indicadores semanais e mensais por município, estado e produto.',
+      page: 'projetos/laboratorio/fuel-intelligence.html',
+      tags: ['Python', 'PySpark', 'Spark Declarative Pipelines', 'SQL', 'Parquet', 'Streamlit', 'Docker'],
+    },
+  ],
 
   professionalProjects: [
     {

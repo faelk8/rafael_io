@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10141c" />
+    <meta name="description" content="Laboratório que transforma a pesquisa de preços de combustíveis da ANP em indicadores semanais e mensais por município, estado e produto." />
+    <title>Fuel Intelligence · Rafael Batista</title>
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../../styles.css" />
+    <script src="../../locales/messages.js" defer></script>
+    <script src="../../i18n.js" defer></script>
+</head>
+
+<body data-project="fuel-intelligence" data-story="html">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="header wrap">
+        <a class="brand" href="../../index.html" aria-label="Rafael Batista, início">Rafael
+            Batista</a>
+        <nav aria-label="Navegação principal">
+            <a href="../../index.html#sobre">Sobre</a>
+            <a href="../../index.html#projetos">Projetos</a>
+            <a href="../../index.html#habilidades">Habilidades</a>
+            <a href="../../index.html#formacao">Formação</a>
+            <a href="../../index.html#contato">Contato ↗</a>
+        </nav>
+        <div class="language-switcher" role="group" aria-label="Selecionar idioma" hidden>
+            <button type="button" class="language-button" data-language="pt-BR" lang="pt-BR"
+                aria-label="Português (Brasil)" title="Português (Brasil)" aria-pressed="true"
+                translate="no">
+                <img src="../../assets/flags/br.svg" width="26" height="18" alt=""
+                    aria-hidden="true" />
+                <span>BR</span>
+            </button>
+            <button type="button" class="language-button" data-language="en-US" lang="en-US"
+                aria-label="English (United States)" title="English (United States)"
+                aria-pressed="false" translate="no">
+                <img src="../../assets/flags/us.svg" width="26" height="18" alt=""
+                    aria-hidden="true" />
+                <span>US</span>
+            </button>
+            <button type="button" class="language-button" data-language="es-ES" lang="es-ES"
+                aria-label="Español (España)" title="Español (España)" aria-pressed="false"
+                translate="no">
+                <img src="../../assets/flags/es.svg" width="26" height="18" alt=""
+                    aria-hidden="true" />
+                <span>ES</span>
+            </button>
+        </div>
+
+    </header>
+    <main class="wrap project-page" id="conteudo">
+        <a class="project-back" href="../../index.html#laboratory-section">← Voltar para o laboratório</a>
+        <article id="project-article" aria-labelledby="project-title">
+            <p class="eyebrow">LABORATÓRIO</p>
+            <h1 id="project-title">Fuel Intelligence</h1>
+            <p class="project-page-intro" id="project-description">Laboratório que transforma a pesquisa de preços de combustíveis da ANP em indicadores semanais e mensais por município, estado e produto.</p>
+            <p class="project-repository-link"><a href="https://github.com/faelk8/lab_int_prompt" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a></p>
+            <div class="tags" id="project-tags" aria-label="Tecnologias">
+                <span class="tag">Python</span>
+                <span class="tag">PySpark</span>
+                <span class="tag">Spark Declarative Pipelines</span>
+                <span class="tag">SQL</span>
+                <span class="tag">Parquet</span>
+                <span class="tag">Streamlit</span>
+                <span class="tag">Docker</span>
+            </div>
+            <div id="project-story">
+                <section class="project-story-section">
+                    <h2>O problema</h2>
+                    <p>A ANP publica a pesquisa de preços de combustíveis em arquivos com períodos e formatos diferentes. Uma média isolada também pode enganar quando poucos postos foram visitados. O Fuel Intelligence organiza esses dados e mostra quantas coletas sustentam cada indicador.</p>
+                </section>
+                <section class="project-story-section">
+                    <h2>Como os dados fluem</h2>
+                    <p>Uma ferramenta de linha de comando encontra os arquivos no catálogo da ANP, guarda os originais com hash SHA-256 e prepara um formato único. O Spark Declarative Pipelines organiza os dados em Bronze, Silver e Gold, com uma quarentena para datas e preços inválidos.</p>
+                    <p>Um job em PySpark reaproveita as mesmas consultas SQL e gera o arquivo usado pelo painel em Streamlit.</p>
+                </section>
+                <section class="project-story-section">
+                    <h2>O que o painel permite explorar</h2>
+                    <p>O painel apresenta média, mediana, percentis, mínimo, máximo e variação entre períodos, por semana ou por mês, e compara até seis localidades. Por padrão, só aparecem grupos com pelo menos cinco observações.</p>
+                </section>
+                <section class="project-story-section">
+                    <h2>Resultados e limites</h2>
+                    <p>Com dados reais do segundo semestre de 2024 e de janeiro de 2025, o pipeline processou 467.891 linhas e gerou 52.005 grupos semanais e 12.357 mensais. A suíte de 34 testes passou, com 83% de cobertura.</p>
+                    <p>Os valores descrevem a amostra da pesquisa, e não todos os postos do país. O projeto analisa o histórico e não faz previsão de preços.</p>
+                </section>
+            </div>
+        </article>
+    </main>
+    <footer class="wrap footer">
+        <a class="brand" href="../../index.html" aria-label="Voltar ao início">Rafael
+            Batista</a><span>Rafael Batista</span><a href="../../index.html#projetos">Todos os
+            projetos
+            ↑</a>
+    </footer>
+</body>
+
+</html>
