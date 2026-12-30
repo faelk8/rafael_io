@@ -1852,5 +1852,65 @@ window.SITE_TRANSLATIONS = {
   "Agregações batch": [
     "Batch aggregations",
     "Agregaciones batch"
+  ],
+  "Habilidades": [
+    "Skills",
+    "Habilidades"
+  ],
+  "FERRAMENTAS": [
+    "TOOLS",
+    "HERRAMIENTAS"
+  ],
+  "Habilidades técnicas": [
+    "Technical skills",
+    "Habilidades técnicas"
+  ],
+  "Ferramentas e tecnologias que utilizo no trabalho, em projetos pessoais e em estudos.": [
+    "Tools and technologies I use at work, in personal projects, and in my studies.",
+    "Herramientas y tecnologías que utilizo en el trabajo, en proyectos personales y en mis estudios."
+  ],
+  "Linguagens e engenharia": [
+    "Languages and engineering",
+    "Lenguajes e ingeniería"
+  ],
+  "Streaming e mensageria": [
+    "Streaming and messaging",
+    "Streaming y mensajería"
+  ],
+  "Orquestração e plataforma": [
+    "Orchestration and platform",
+    "Orquestación y plataforma"
+  ],
+  "Bancos de dados e armazenamento": [
+    "Databases and storage",
+    "Bases de datos y almacenamiento"
+  ],
+  "Observabilidade": [
+    "Observability",
+    "Observabilidad"
+  ],
+  "Análise e visualização": [
+    "Analytics and visualization",
+    "Análisis y visualización"
+  ],
+  "Machine learning e IA": [
+    "Machine learning and AI",
+    "Machine learning e IA"
+  ],
+  "Processamento de dados": [
+    "Data processing",
+    "Procesamiento de datos"
+  ],
+  "Integrações": [
+    "Integrations",
+    "Integraciones"
+  ],
+  "MetaTrader 5 com Python": [
+    "MetaTrader 5 with Python",
+    "MetaTrader 5 con Python"
+  ],
+  "Inteligência Artificial": [
+    "Artificial Intelligence",
+    "Inteligencia Artificial"
   ]
 };

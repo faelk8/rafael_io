@@ -114,6 +114,15 @@ p, li, figcaption{text-align:justify;hyphens:auto}
   margin-top: 6px;
 }
 
+/* Habilidades técnicas: categoria à esquerda, ferramentas à direita. */
+.skills-list { margin: 0; }
+.skills-row { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 24px; align-items: baseline; padding-block: 20px; border-top: 1px solid var(--line); }
+.skills-row:last-child { padding-bottom: 0; }
+.skills-row dt { font: 500 18px/1.35 var(--heading); }
+.skills-row dd { margin: 0; }
+.skills-row .tag { font-size: 14px; padding: 4px 12px; }
+@media (max-width: 640px) { .skills-row { grid-template-columns: 1fr; gap: 12px; } }
+
 /* Formação acadêmica e cursos relevantes. */
 .education-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .education-card{min-width:0;padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:7px;overflow-wrap:anywhere}

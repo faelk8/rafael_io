@@ -8,6 +8,45 @@ window.PROFILE = {
   github: 'faelk8', // Somente o usuário, sem https://github.com/
   email: 'rbtista@hotmail.com',
   linkedin: 'https://www.linkedin.com/in/rbtista/', // URL completa do seu perfil
+  // Habilidades técnicas, agrupadas por categoria. Categorias sem nome ou sem ferramentas não aparecem.
+  skills: [
+    {
+      category: 'Linguagens e engenharia',
+      tools: ['Python', 'SQL', 'R', 'Pydantic', 'SQLAlchemy', 'FastAPI', 'Flask'],
+    },
+    {
+      category: 'Processamento de dados',
+      tools: ['Apache Spark', 'Hadoop', 'dbt', 'Pandas', 'Alteryx'],
+    },
+    {
+      category: 'Streaming e mensageria',
+      tools: ['Apache Kafka', 'Debezium', 'KSQL', 'Avro', 'RabbitMQ'],
+    },
+    {
+      category: 'Orquestração e plataforma',
+      tools: ['Apache Airflow', 'Docker', 'Kubernetes', 'GitHub Actions', 'Amazon EC2'],
+    },
+    {
+      category: 'Bancos de dados e armazenamento',
+      tools: ['PostgreSQL', 'MySQL', 'SQL Server', 'ClickHouse', 'Amazon Redshift', 'MongoDB', 'Elasticsearch', 'Redis', 'Amazon S3', 'MinIO', 'Parquet'],
+    },
+    {
+      category: 'Observabilidade',
+      tools: ['Grafana', 'Loki', 'Promtail'],
+    },
+    {
+      category: 'Análise e visualização',
+      tools: ['Dremio', 'Apache Superset', 'Power BI', 'Looker Studio'],
+    },
+    {
+      category: 'Machine learning e IA',
+      tools: ['Scikit-learn', 'PyTorch', 'Keras', 'Ollama', 'pgvector'],
+    },
+    {
+      category: 'Integrações',
+      tools: ['MetaTrader 5 com Python', 'MCP'],
+    },
+  ],
   // Formação e cursos relevantes. Duplique o exemplo e preencha com seus dados reais.
   // category: 'Formação acadêmica', 'Curso' ou 'Certificação'.
   // period: ano, intervalo de anos ou previsão de conclusão; status: 'Concluído' ou 'Em andamento'.
