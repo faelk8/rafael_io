@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#10141c" />
   <meta name="description"
-    content="Meu ambiente pessoal de IA local, com Ollama, modelos executados na GPU e agentes especializados para apoiar meus projetos e tarefas do dia a dia." />
+    content="O Jota é um agente pessoal que roda no meu computador. Ele combina modelos de linguagem locais com IA simbólica: um grafo de conhecimento e regras explícitas que guardam, relacionam e conferem o que o modelo aprende sobre cada assunto." />
   <title>Agente Pessoal Com IA Local - IA Simbólica · Rafael Batista</title>
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="../../styles.css" />
@@ -53,7 +53,6 @@
         <span class="tag">Qwen2.5-Coder</span>
         <span class="tag">Python</span>
         <span class="tag">PostgreSQL</span>
-        <span class="tag">pgvector</span>
         <span class="tag">Neo4j</span>
         <span class="tag">IA simbólica</span>
         <span class="tag">Embeddings</span>
@@ -81,20 +80,19 @@
 
       <section class="project-story-section">
         <h2>Jota, o agente principal</h2>
-        <p>O projeto começou com a vontade de executar modelos de linguagem localmente e virou uma plataforma com vários agentes. O Jota é o agente principal: conversa comigo, entende o pedido, consulta a memória, usa as ferramentas e orquestra o restante dos agentes.</p>
-        <p>Os outros agentes trabalham como subagentes, cada um com uma responsabilidade pequena e bem definida:</p>
+        <p>O projeto começou com a vontade de executar modelos de linguagem localmente e virou uma plataforma com vários agentes. O Jota é o agente principal: conversa comigo, entende o pedido, consulta a memória, usa as ferramentas e orquestra os agentes de memória e pesquisa.</p>
+        <p>Esses agentes trabalham como subagentes, cada um com uma responsabilidade pequena e bem definida:</p>
         <ul>
           <li>Memória: a subconsciência extrai o conhecimento das conversas, o conexão cerebral encontra relações entre os assuntos e o intérprete separa os fatos que respondem à pergunta.</li>
           <li>Pesquisa: o pesquisador busca em fontes públicas o que falta na memória e o curador da biblioteca indica livros quando o Jota não sabe responder.</li>
-          <li>Programação: um agente para Python e outro para PostgreSQL.</li>
-          <li>Texto e documentação: resumo de conversas, docstrings e documentação Sphinx.</li>
         </ul>
+        <p>Também configurei perfis especializados em Python, PostgreSQL, resumo, docstrings e documentação Sphinx, que o Jota ainda não aciona.</p>
         <p>Há ainda o maker, um perfil separado para modelar peças 3D no FreeCAD e simular mecanismos no MuJoCo.</p>
       </section>
 
       <section class="project-story-section">
         <h2>Modelos locais, vários comportamentos</h2>
-        <p>Dois modelos dividem o trabalho, ambos executados pelo Ollama. O qwen3:8b atende o Jota, o maker e os agentes de memória e pesquisa. O qwen2.5-coder:7b fica com programação, resumo e documentação.</p>
+        <p>Dois modelos dividem o trabalho, ambos executados pelo Ollama. O qwen3:8b atende o Jota, o maker e os agentes de memória e pesquisa, além de resumir as conversas. O qwen2.5-coder:7b é o modelo dos perfis de programação e documentação.</p>
         <p>O comportamento de cada agente é definido por configuração: prompt, temperatura, ferramentas permitidas, quantidade máxima de passos e formato de saída. Isso permite especializar agentes sem precisar de um modelo diferente para cada tarefa.</p>
       </section>
 

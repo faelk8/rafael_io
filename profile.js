@@ -184,7 +184,7 @@ window.PROFILE = {
     {
       "slug": "agente-pessoal-ia-local",
       "name": "Agente Pessoal Com IA Local - IA Simbólica",
-      "description": "O Jota roda no meu computador e orquestra agentes de memória, pesquisa, programação e documentação, com modelos locais e um grafo de conhecimento que cresce com o uso.",
+      "description": "O Jota roda no meu computador e orquestra agentes de memória e pesquisa, com modelos locais e um grafo de conhecimento que cresce com o uso.",
       "page": "projetos/pessoais/agente-pessoal-ia-local.html",
       "tags": [
         "Ollama",

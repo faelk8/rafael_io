@@ -257,10 +257,6 @@ window.SITE_TRANSLATIONS = {
     "All projects ↑",
     "Todos los proyectos ↑"
   ],
-  "Meu ambiente pessoal de IA local, com Ollama, modelos executados na GPU e agentes especializados para apoiar meus projetos e tarefas do dia a dia.": [
-    "My personal local AI environment, with Ollama, GPU-powered models, and specialized agents to support my projects and everyday tasks.",
-    "Mi entorno personal de IA local, con Ollama, modelos ejecutados en la GPU y agentes especializados para ayudarme con mis proyectos y tareas cotidianas."
-  ],
   "← Voltar para os projetos pessoais": [
     "← Back to personal projects",
     "← Volver a los proyectos personales"
@@ -1917,13 +1913,13 @@ window.SITE_TRANSLATIONS = {
     "Jota, the main agent",
     "Jota, el agente principal"
   ],
-  "O projeto começou com a vontade de executar modelos de linguagem localmente e virou uma plataforma com vários agentes. O Jota é o agente principal: conversa comigo, entende o pedido, consulta a memória, usa as ferramentas e orquestra o restante dos agentes.": [
-    "The project started with the wish to run language models locally and became a platform with several agents. Jota is the main agent: it talks to me, understands the request, consults the memory, uses the tools, and orchestrates the other agents.",
-    "El proyecto comenzó con las ganas de ejecutar modelos de lenguaje localmente y se convirtió en una plataforma con varios agentes. Jota es el agente principal: conversa conmigo, entiende la petición, consulta la memoria, usa las herramientas y orquesta al resto de los agentes."
+  "O projeto começou com a vontade de executar modelos de linguagem localmente e virou uma plataforma com vários agentes. O Jota é o agente principal: conversa comigo, entende o pedido, consulta a memória, usa as ferramentas e orquestra os agentes de memória e pesquisa.": [
+    "The project started with the wish to run language models locally and became a platform with several agents. Jota is the main agent: it talks to me, understands the request, consults the memory, uses the tools, and orchestrates the memory and research agents.",
+    "El proyecto comenzó con las ganas de ejecutar modelos de lenguaje localmente y se convirtió en una plataforma con varios agentes. Jota es el agente principal: conversa conmigo, entiende la petición, consulta la memoria, usa las herramientas y orquesta a los agentes de memoria e investigación."
   ],
-  "Os outros agentes trabalham como subagentes, cada um com uma responsabilidade pequena e bem definida:": [
-    "The other agents work as subagents, each with a small, well-defined responsibility:",
-    "Los demás agentes trabajan como subagentes, cada uno con una responsabilidad pequeña y bien definida:"
+  "Esses agentes trabalham como subagentes, cada um com uma responsabilidade pequena e bem definida:": [
+    "These agents work as subagents, each with a small, well-defined responsibility:",
+    "Estos agentes trabajan como subagentes, cada uno con una responsabilidad pequeña y bien definida:"
   ],
   "Memória: a subconsciência extrai o conhecimento das conversas, o conexão cerebral encontra relações entre os assuntos e o intérprete separa os fatos que respondem à pergunta.": [
     "Memory: the subconscious extracts knowledge from conversations, the brain connection agent finds relationships between subjects, and the interpreter selects the facts that answer the question.",
@@ -1933,14 +1929,6 @@ window.SITE_TRANSLATIONS = {
     "Research: the researcher looks in public sources for what is missing from memory, and the library curator suggests books when Jota cannot answer.",
     "Investigación: el investigador busca en fuentes públicas lo que falta en la memoria y el curador de la biblioteca sugiere libros cuando Jota no sabe responder."
   ],
-  "Programação: um agente para Python e outro para PostgreSQL.": [
-    "Programming: one agent for Python and another for PostgreSQL.",
-    "Programación: un agente para Python y otro para PostgreSQL."
-  ],
-  "Texto e documentação: resumo de conversas, docstrings e documentação Sphinx.": [
-    "Text and documentation: conversation summaries, docstrings, and Sphinx documentation.",
-    "Texto y documentación: resumen de conversaciones, docstrings y documentación Sphinx."
-  ],
   "Há ainda o maker, um perfil separado para modelar peças 3D no FreeCAD e simular mecanismos no MuJoCo.": [
     "There is also maker, a separate profile for modeling 3D parts in FreeCAD and simulating mechanisms in MuJoCo.",
     "También está maker, un perfil independiente para modelar piezas 3D en FreeCAD y simular mecanismos en MuJoCo."
@@ -1949,9 +1937,9 @@ window.SITE_TRANSLATIONS = {
     "Local models, many behaviors",
     "Modelos locales, varios comportamientos"
   ],
-  "Dois modelos dividem o trabalho, ambos executados pelo Ollama. O qwen3:8b atende o Jota, o maker e os agentes de memória e pesquisa. O qwen2.5-coder:7b fica com programação, resumo e documentação.": [
-    "Two models share the work, both running on Ollama. qwen3:8b serves Jota, maker, and the memory and research agents. qwen2.5-coder:7b handles programming, summaries, and documentation.",
-    "Dos modelos se reparten el trabajo, ambos ejecutados con Ollama. qwen3:8b atiende a Jota, a maker y a los agentes de memoria e investigación. qwen2.5-coder:7b se encarga de programación, resumen y documentación."
+  "Dois modelos dividem o trabalho, ambos executados pelo Ollama. O qwen3:8b atende o Jota, o maker e os agentes de memória e pesquisa, além de resumir as conversas. O qwen2.5-coder:7b é o modelo dos perfis de programação e documentação.": [
+    "Two models share the work, both running on Ollama. qwen3:8b serves Jota, maker, and the memory and research agents, and also summarizes the conversations. qwen2.5-coder:7b is the model for the programming and documentation profiles.",
+    "Dos modelos se reparten el trabajo, ambos ejecutados con Ollama. qwen3:8b atiende a Jota, a maker y a los agentes de memoria e investigación, y además resume las conversaciones. qwen2.5-coder:7b es el modelo de los perfiles de programación y documentación."
   ],
   "O comportamento de cada agente é definido por configuração: prompt, temperatura, ferramentas permitidas, quantidade máxima de passos e formato de saída. Isso permite especializar agentes sem precisar de um modelo diferente para cada tarefa.": [
     "Each agent’s behavior is defined through configuration: prompt, temperature, allowed tools, maximum number of steps, and output format. This makes it possible to specialize agents without needing a different model for each task.",
@@ -2065,9 +2053,9 @@ window.SITE_TRANSLATIONS = {
     "Jota lets me study the local side of this combination in practice: what an 8-billion-parameter model handles well with good memory and clear rules, and when it is worth turning to a larger model.",
     "Jota me permite estudiar en la práctica el lado local de esta combinación: qué resuelve bien un modelo de 8000 millones de parámetros con buena memoria y reglas claras, y en qué momento vale la pena recurrir a un modelo mayor."
   ],
-  "O Jota roda no meu computador e orquestra agentes de memória, pesquisa, programação e documentação, com modelos locais e um grafo de conhecimento que cresce com o uso.": [
-    "Jota runs on my computer and orchestrates memory, research, programming, and documentation agents, with local models and a knowledge graph that grows with use.",
-    "Jota se ejecuta en mi ordenador y orquesta agentes de memoria, investigación, programación y documentación, con modelos locales y un grafo de conocimiento que crece con el uso."
+  "O Jota roda no meu computador e orquestra agentes de memória e pesquisa, com modelos locais e um grafo de conhecimento que cresce com o uso.": [
+    "Jota runs on my computer and orchestrates memory and research agents, with local models and a knowledge graph that grows with use.",
+    "Jota se ejecuta en mi ordenador y orquesta agentes de memoria e investigación, con modelos locales y un grafo de conocimiento que crece con el uso."
   ],
   "Desenvolvo este projeto como uma plataforma experimental de agentes de IA para uso no meu próprio ambiente de desenvolvimento. A proposta não é apenas conversar com um modelo local, mas construir toda a infraestrutura necessária ao redor dele: orquestração, memória, recuperação de contexto, ferramentas, segurança, interfaces e integração com projetos.": [
     "I develop this project as an experimental AI agent platform for use in my own development environment. The goal is not just to chat with a local model, but to build all the infrastructure it needs: orchestration, memory, context retrieval, tools, security, interfaces, and project integration.",
@@ -2476,5 +2464,9 @@ window.SITE_TRANSLATIONS = {
   "Os dados de origem são atualizados apenas duas vezes por dia. Repetir a mesma consulta a cada acesso traria quase sempre o mesmo resultado, por isso o que já foi consultado fica no Redis por 4 horas e o banco é poupado de buscas desnecessárias.": [
     "The source data is updated only twice a day. Repeating the same query on every visit would almost always return the same result, so what has already been queried stays in Redis for 4 hours and the database is spared unnecessary queries.",
     "Los datos de origen se actualizan solo dos veces al día. Repetir la misma consulta en cada acceso traería casi siempre el mismo resultado; por eso, lo ya consultado permanece en Redis durante 4 horas y la base de datos se ahorra consultas innecesarias."
+  ],
+  "Também configurei perfis especializados em Python, PostgreSQL, resumo, docstrings e documentação Sphinx, que o Jota ainda não aciona.": [
+    "I have also configured profiles specialized in Python, PostgreSQL, summaries, docstrings, and Sphinx documentation, which Jota does not call yet.",
+    "También configuré perfiles especializados en Python, PostgreSQL, resumen, docstrings y documentación Sphinx, que Jota todavía no activa."
   ]
 };
