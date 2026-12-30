@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#10141c" />
+  <meta name="description"
+    content="Sistema que reúne em um único e-mail os alertas que cada usuário escolhe receber, com valores e condições definidos por ele, e apresenta os dados do Amazon Redshift em dashboards." />
+  <title>Alerta de Monitoramento Único · Rafael Batista</title>
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script src="../../locales/messages.js" defer></script>
+  <script src="../../i18n.js" defer></script>
+</head>
+
+<body data-project="alerta-monitoramento-unico" data-story="html">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="header wrap">
+    <a class="brand" href="../../index.html" aria-label="Rafael Batista, início">Rafael Batista</a>
+    <nav aria-label="Navegação principal">
+      <a href="../../index.html#sobre">Sobre</a>
+      <a href="../../index.html#projetos">Projetos</a>
+      <a href="../../index.html#habilidades">Habilidades</a>
+      <a href="../../index.html#formacao">Formação</a>
+      <a href="../../index.html#contato">Contato ↗</a>
+    </nav>
+    <div class="language-switcher" role="group" aria-label="Selecionar idioma" hidden>
+      <button type="button" class="language-button" data-language="pt-BR" lang="pt-BR"
+        aria-label="Português (Brasil)" title="Português (Brasil)" aria-pressed="true"
+        translate="no">
+        <img src="../../assets/flags/br.svg" width="26" height="18" alt="" aria-hidden="true" />
+        <span>BR</span>
+      </button>
+      <button type="button" class="language-button" data-language="en-US" lang="en-US"
+        aria-label="English (United States)" title="English (United States)" aria-pressed="false"
+        translate="no">
+        <img src="../../assets/flags/us.svg" width="26" height="18" alt="" aria-hidden="true" />
+        <span>US</span>
+      </button>
+      <button type="button" class="language-button" data-language="es-ES" lang="es-ES"
+        aria-label="Español (España)" title="Español (España)" aria-pressed="false" translate="no">
+        <img src="../../assets/flags/es.svg" width="26" height="18" alt="" aria-hidden="true" />
+        <span>ES</span>
+      </button>
+    </div>
+
+  </header>
+  <main class="wrap project-page" id="conteudo">
+    <a class="project-back" href="../../index.html#projetos">← Voltar para os projetos</a>
+    <article id="project-article" aria-labelledby="project-title">
+      <p class="eyebrow">EXPERIÊNCIA PROFISSIONAL</p>
+      <h1 id="project-title">Alerta de Monitoramento Único</h1>
+      <p class="project-page-intro" id="project-description">Sistema que reúne em um único e-mail os alertas que cada usuário escolhe receber, com valores e condições definidos por ele, e apresenta os dados do Amazon Redshift em dashboards.</p>
+      <div class="tags" aria-label="Tecnologias">
+        <span class="tag">Python</span>
+        <span class="tag">Flask</span>
+        <span class="tag">Amazon Redshift</span>
+        <span class="tag">Redis</span>
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">Dashboards</span>
+        <span class="tag">Alertas por e-mail</span>
+        <span class="tag">Controle de acesso</span>
+      </div>
+      <div id="project-story">
+        <section class="project-story-section">
+          <h2>O desafio</h2>
+          <p>Mais de 60 alertas chegavam por e-mail todos os dias. Com esse volume, ficava inviável acompanhar cada mensagem e perceber o que realmente precisava de atenção.</p>
+          <p>Era preciso inverter a lógica: em vez de todos receberem tudo, cada pessoa deveria escolher o que acompanhar e a partir de qual valor ser avisada.</p>
+        </section>
+
+        <section class="project-story-section">
+          <h2>Minha contribuição</h2>
+          <p>Desenvolvi o projeto sozinho, de ponta a ponta: a análise dos dados, a API, os dashboards, o motor de alertas, o envio dos e-mails, os logs e todo o controle de acesso.</p>
+        </section>
+
+        <section class="project-story-section">
+          <h2>O que o sistema monitora</h2>
+          <ul>
+            <li>Faturamento</li>
+            <li>Estoque</li>
+            <li>Padronização e alterações no cadastro de produtos</li>
+            <li>Alterações de valores</li>
+            <li>Alterações de embalagem</li>
+          </ul>
+          <p>A embalagem é um bom exemplo de detalhe que faz diferença. Quando um produto passa de 1 para 5 ou 20 litros, a mudança influencia o estoque, e percebê-la cedo ajuda a evitar erros de interpretação.</p>
+        </section>
+
+        <section class="project-story-section">
+          <h2>Alertas com as regras de cada usuário</h2>
+          <p>Cada usuário escolhe os alertas que deseja receber e define a condição de disparo. Alguns exemplos:</p>
+          <ul>
+            <li>Queda de faturamento acima de 5%</li>
+            <li>Alteração de cadastro em mais de 15 produtos</li>
+            <li>Qualquer alteração de produto, sem valor mínimo</li>
+          </ul>
+          <p>Também é possível escrever um texto para explicar o alerta e ver uma prévia de como o e-mail vai chegar, para ajustá-lo antes de usar. Depois, o alerta pode ser editado, desativado ou excluído. Quem precisar pode criar mais de uma versão do mesmo alerta, com condições diferentes.</p>
+        </section>
+
+        <section class="project-story-section">
+          <h2>Um único e-mail, só quando é preciso</h2>
+          <p>Quando há alertas, o usuário recebe apenas um e-mail com todos eles reunidos. Quando não há nenhum, nada é enviado. Assim, receber a mensagem já significa que existe algo para verificar.</p>
+        </section>
+
+        <section class="project-story-section">
+          <h2>API, Redshift e cache com Redis</h2>
+          <p>A API, feita em Flask, consulta o Amazon Redshift e entrega os resultados para os dashboards, construídos com HTML, CSS e JavaScript.</p>
+          <p>Os dados de origem são atualizados apenas duas vezes por dia. Repetir a mesma consulta a cada acesso traria quase sempre o mesmo resultado, por isso o que já foi consultado fica no Redis por 4 horas e o banco é poupado de buscas desnecessárias.</p>
+        </section>
+
+        <section class="project-story-section">
+          <h2>Permissões e registro de ações</h2>
+          <p>O acesso é organizado por setor e por nível de permissão, que definem o que cada pessoa pode ver e fazer. O sistema também registra as ações em log: quem fez o quê e quem liberou cada acesso.</p>
+        </section>
+
+        <section class="project-story-section">
+          <h2>O resultado</h2>
+          <p>Os vários alertas do dia deram lugar a um único e-mail, montado com os valores e as condições que cada usuário definiu. A quantidade de mensagens diminuiu, e o conteúdo ficou mais relevante para quem recebe.</p>
+        </section>
+      </div>
+    </article>
+  </main>
+  <footer class="wrap footer">
+    <a class="brand" href="../../index.html" aria-label="Voltar ao início">Rafael Batista</a>
+    <span>Rafael Batista</span>
+    <a href="../../index.html#projetos">Todos os projetos ↑</a>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10141c" />
+    <meta name="description" content="Laboratório local que coleta dados climáticos históricos e os transforma, com Spark, em indicadores diários e móveis de temperatura e precipitação." />
+    <title>ClimateWatch · Rafael Batista</title>
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../../styles.css" />
+    <script src="../../locales/messages.js" defer></script>
+    <script src="../../i18n.js" defer></script>
+</head>
+
+<body data-project="climatewatch" data-story="html">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="header wrap">
+        <a class="brand" href="../../index.html" aria-label="Rafael Batista, início">Rafael
+            Batista</a>
+        <nav aria-label="Navegação principal">
+            <a href="../../index.html#sobre">Sobre</a>
+            <a href="../../index.html#projetos">Projetos</a>
+            <a href="../../index.html#habilidades">Habilidades</a>
+            <a href="../../index.html#formacao">Formação</a>
+            <a href="../../index.html#contato">Contato ↗</a>
+        </nav>
+        <div class="language-switcher" role="group" aria-label="Selecionar idioma" hidden>
+            <button type="button" class="language-button" data-language="pt-BR" lang="pt-BR"
+                aria-label="Português (Brasil)" title="Português (Brasil)" aria-pressed="true"
+                translate="no">
+                <img src="../../assets/flags/br.svg" width="26" height="18" alt=""
+                    aria-hidden="true" />
+                <span>BR</span>
+            </button>
+            <button type="button" class="language-button" data-language="en-US" lang="en-US"
+                aria-label="English (United States)" title="English (United States)"
+                aria-pressed="false" translate="no">
+                <img src="../../assets/flags/us.svg" width="26" height="18" alt=""
+                    aria-hidden="true" />
+                <span>US</span>
+            </button>
+            <button type="button" class="language-button" data-language="es-ES" lang="es-ES"
+                aria-label="Español (España)" title="Español (España)" aria-pressed="false"
+                translate="no">
+                <img src="../../assets/flags/es.svg" width="26" height="18" alt=""
+                    aria-hidden="true" />
+                <span>ES</span>
+            </button>
+        </div>
+
+    </header>
+    <main class="wrap project-page" id="conteudo">
+        <a class="project-back" href="../../index.html#laboratory-section">← Voltar para o laboratório</a>
+        <article id="project-article" aria-labelledby="project-title">
+            <p class="eyebrow">LABORATÓRIO</p>
+            <h1 id="project-title">ClimateWatch</h1>
+            <p class="project-page-intro" id="project-description">Laboratório local que coleta dados climáticos históricos e os transforma, com Spark, em indicadores diários e móveis de temperatura e precipitação.</p>
+            <p class="project-repository-link"><a href="https://github.com/faelk8/lab_clima" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a></p>
+            <div class="tags" id="project-tags" aria-label="Tecnologias">
+                <span class="tag">Python</span>
+                <span class="tag">Apache Spark</span>
+                <span class="tag">Spark Declarative Pipelines</span>
+                <span class="tag">SQL</span>
+                <span class="tag">Docker Compose</span>
+                <span class="tag">Open-Meteo</span>
+            </div>
+            <div id="project-story">
+                <section class="project-story-section">
+                    <h2>O problema</h2>
+                    <p>Dados climáticos parecem simples até surgirem horas ausentes, unidades diferentes, correções da fonte e cidades em fusos horários distintos. O ClimateWatch é um laboratório para estudar como tratar essas situações sem perder a origem de cada informação.</p>
+                </section>
+                <section class="project-story-section">
+                    <h2>Como os dados fluem</h2>
+                    <p>A coleta consulta a API da Open-Meteo para São Paulo, Recife e Manaus somente quando eu a inicio. Cada resposta é guardada como foi recebida, com um hash SHA-256 e um registro de proveniência.</p>
+                    <p>O Spark Declarative Pipelines lê esses arquivos sem acessar a internet e monta três camadas:</p>
+                    <ul>
+                        <li>Bronze: os dados originais e sua proveniência.</li>
+                        <li>Silver: uma linha por hora, com unidades convertidas, revisões resolvidas e linhas rejeitadas separadas com o motivo.</li>
+                        <li>Gold: resumo diário, janela móvel de 24 horas e ranking dos dias completos.</li>
+                    </ul>
+                    <p>Um painel local consulta a camada Gold, com filtros por cidade e período.</p>
+                </section>
+                <section class="project-story-section">
+                    <h2>Decisões que orientam o projeto</h2>
+                    <p>Escolhi o processamento em lote e registrei o motivo em um ADR: a fonte oferece consultas históricas, e o Kafka traria mais operação sem uma necessidade real de baixa latência.</p>
+                    <p>São Paulo e Manaus estão em fusos diferentes. Por isso, cada registro guarda o horário local e o horário em UTC, uma referência única para todas as cidades. O total do dia é calculado da meia-noite à meia-noite no horário de cada cidade.</p>
+                </section>
+                <section class="project-story-section">
+                    <h2>Resultados e limites</h2>
+                    <p>O laboratório pode ser reprocessado a partir dos arquivos guardados e tem uma demonstração que funciona sem internet, com dados sintéticos. Os indicadores mostram quantas horas foram observadas, para que uma lacuna não pareça falta de chuva.</p>
+                    <p>É um projeto de estudo com dados históricos. Ele não faz previsão do tempo nem emite alertas oficiais.</p>
+                </section>
+            </div>
+        </article>
+    </main>
+    <footer class="wrap footer">
+        <a class="brand" href="../../index.html" aria-label="Voltar ao início">Rafael
+            Batista</a><span>Rafael Batista</span><a href="../../index.html#projetos">Todos os
+            projetos
+            ↑</a>
+    </footer>
+</body>
+
+</html>

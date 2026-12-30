@@ -8,9 +8,9 @@ Na pasta do projeto, execute:
 
 ```sh
 python3 scripts/dev.py
-# ou, sem recarga automática
-python3 -m http.server 8095 --bind 127.0.0.1
 ```
+
+A página recarrega sozinha sempre que um arquivo do site é salvo. Evite `python3 -m http.server`: ele não recarrega a página, e o navegador pode continuar mostrando arquivos antigos do cache.
 
 Abra http://localhost:8095. A porta padrão deste projeto é 8095 para evitar conflitos com outros serviços locais. Se estiver ocupada, `scripts/dev.py` escolhe a próxima disponível e mostra o endereço no terminal.
 
@@ -84,6 +84,19 @@ Continue em outro parágrafo para detalhar uma decisão.`,
 
 Edite o arquivo localmente ou pelo GitHub e envie a alteração à branch `main` para atualizar o site. Não há editor de texto dentro da página pública.
 
+## Habilidades técnicas
+
+A lista `skills` em `profile.js` alimenta a seção **Habilidades técnicas**. Cada item tem uma categoria e suas ferramentas, exibidas na ordem da lista:
+
+```js
+{
+  category: 'Observabilidade',
+  tools: ['Grafana', 'Loki', 'Promtail'],
+},
+```
+
+Categorias sem nome ou sem ferramentas são omitidas. Se a lista ficar vazia, a seção não aparece. Ao criar uma categoria, inclua a tradução em `locales/messages.js`; nomes de ferramentas não precisam de tradução.
+
 ## Formação e cursos relevantes
 
 Preencha a lista `education` em `profile.js` para adicionar formações, cursos e certificações à seção **Formação**. Os cartões seguem a ordem da lista. Use seus dados reais neste modelo:
@@ -156,4 +169,4 @@ Edite os cartões pessoais em `personalProjects`, no `profile.js`, e o relato di
 
 As seções de projetos profissionais, pessoais, Laboratório / Estudo de Caso e GitHub mostram até quatro cartões por página, com os controles Anterior e Próxima quando há mais projetos. Cada seção tem paginação independente.
 
-Edite `laboratoryProjects` em `profile.js` para cadastrar experimentos. O relato do RaceStream Lab fica em `projetos/laboratorio/racestream-lab.html`.
+Edite `laboratoryProjects` em `profile.js` para cadastrar experimentos. Cada laboratório tem seu relato em `projetos/laboratorio/`.

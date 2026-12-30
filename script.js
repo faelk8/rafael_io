@@ -124,6 +124,17 @@
     });
     paginateProjects(byId(`${group}-list`));
   }
+  function renderSkills() {
+    const groups = (profile.skills || []).filter(group => group.category?.trim() && group.tools?.length);
+    byId('habilidades').hidden = groups.length === 0;
+    for (const group of groups) {
+      const row = document.createElement('div'); row.className = 'skills-row';
+      const category = document.createElement('dt'); category.textContent = group.category;
+      const tools = document.createElement('dd'); tools.className = 'tags'; addTags(tools, group.tools);
+      row.append(category, tools);
+      byId('skills-list').append(row);
+    }
+  }
   function createCourseList(courses) {
     const list = document.createElement('ul'); list.className = 'education-courses';
     for (const course of Array.isArray(courses) ? courses : []) {
@@ -172,6 +183,7 @@
       byId('education-list').append(card);
     }
   }
+  renderSkills();
   renderEducation();
   renderProjectGroup(profile.professionalProjects || [], 'professional', 'EXPERIÊNCIA PROFISSIONAL');
   renderProjectGroup(profile.personalProjects || [], 'personal', 'PROJETO PESSOAL');

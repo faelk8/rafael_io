@@ -257,14 +257,6 @@ window.SITE_TRANSLATIONS = {
     "All projects ↑",
     "Todos los proyectos ↑"
   ],
-  "Meu ambiente pessoal de IA local, com Ollama, modelos executados na GPU e agentes especializados para apoiar meus projetos e tarefas do dia a dia.": [
-    "My personal local AI environment, with Ollama, GPU-powered models, and specialized agents to support my projects and everyday tasks.",
-    "Mi entorno personal de IA local, con Ollama, modelos ejecutados en la GPU y agentes especializados para ayudarme con mis proyectos y tareas cotidianas."
-  ],
-  "Agente pessoal com IA local · Rafael Batista": [
-    "Personal local AI assistant · Rafael Batista",
-    "Asistente personal con IA local · Rafael Batista"
-  ],
   "← Voltar para os projetos pessoais": [
     "← Back to personal projects",
     "← Volver a los proyectos personales"
@@ -272,10 +264,6 @@ window.SITE_TRANSLATIONS = {
   "PROJETO PESSOAL": [
     "PERSONAL PROJECT",
     "PROYECTO PERSONAL"
-  ],
-  "Agente pessoal com IA local": [
-    "Personal local AI assistant",
-    "Asistente personal con IA local"
   ],
   "Tecnologias e técnicas utilizadas": [
     "Technologies and techniques used",
@@ -1453,10 +1441,6 @@ window.SITE_TRANSLATIONS = {
     "Elastic Stack Specialist — Elasticsearch, Logstash, Kibana, and Beats",
     "Especialista en Elastic Stack: Elasticsearch, Logstash, Kibana y Beats"
   ],
-  "Ambiente de IA local com Ollama, modelos na GPU e agentes especializados para documentação, código e análises, com chat, terminal e um grafo de relações.": [
-    "Local AI environment with Ollama, GPU models, and agents specialized in documentation, coding, and analysis, with chat, terminal access, and a relationship graph.",
-    "Entorno de IA local con Ollama, modelos en GPU y agentes especializados en documentación, código y análisis, con chat, terminal y un grafo de relaciones."
-  ],
   "Sistema que utilizo todos os meses para gerir minha carteira, acompanhar sua evolução e analisar novos aportes com dados de mercado, relatórios e dashboards.": [
     "A system I use every month to manage my portfolio, track its progress, and analyze new investments using market data, reports, and dashboards.",
     "Sistema que utilizo cada mes para gestionar mi cartera, seguir su evolución y analizar nuevas aportaciones con datos de mercado, informes y paneles de control."
@@ -1852,5 +1836,637 @@ window.SITE_TRANSLATIONS = {
   "Agregações batch": [
     "Batch aggregations",
     "Agregaciones batch"
+  ],
+  "Habilidades": [
+    "Skills",
+    "Habilidades"
+  ],
+  "FERRAMENTAS": [
+    "TOOLS",
+    "HERRAMIENTAS"
+  ],
+  "Habilidades técnicas": [
+    "Technical skills",
+    "Habilidades técnicas"
+  ],
+  "Ferramentas e tecnologias que utilizo no trabalho, em projetos pessoais e em estudos.": [
+    "Tools and technologies I use at work, in personal projects, and in my studies.",
+    "Herramientas y tecnologías que utilizo en el trabajo, en proyectos personales y en mis estudios."
+  ],
+  "Linguagens e engenharia": [
+    "Languages and engineering",
+    "Lenguajes e ingeniería"
+  ],
+  "Streaming e mensageria": [
+    "Streaming and messaging",
+    "Streaming y mensajería"
+  ],
+  "Orquestração e plataforma": [
+    "Orchestration and platform",
+    "Orquestación y plataforma"
+  ],
+  "Bancos de dados e armazenamento": [
+    "Databases and storage",
+    "Bases de datos y almacenamiento"
+  ],
+  "Observabilidade": [
+    "Observability",
+    "Observabilidad"
+  ],
+  "Análise e visualização": [
+    "Analytics and visualization",
+    "Análisis y visualización"
+  ],
+  "Machine learning e IA": [
+    "Machine learning and AI",
+    "Machine learning e IA"
+  ],
+  "Processamento de dados": [
+    "Data processing",
+    "Procesamiento de datos"
+  ],
+  "Integrações": [
+    "Integrations",
+    "Integraciones"
+  ],
+  "MetaTrader 5 com Python": [
+    "MetaTrader 5 with Python",
+    "MetaTrader 5 con Python"
+  ],
+  "Agente Pessoal Com IA Local - IA Simbólica": [
+    "Personal Agent With Local AI - Symbolic AI",
+    "Agente Personal Con IA Local - IA Simbólica"
+  ],
+  "Agente Pessoal Com IA Local - IA Simbólica · Rafael Batista": [
+    "Personal Agent With Local AI - Symbolic AI · Rafael Batista",
+    "Agente Personal Con IA Local - IA Simbólica · Rafael Batista"
+  ],
+  "O Jota é um agente pessoal que roda no meu computador. Ele combina modelos de linguagem locais com IA simbólica: um grafo de conhecimento e regras explícitas que guardam, relacionam e conferem o que o modelo aprende sobre cada assunto.": [
+    "Jota is a personal agent that runs on my computer. It combines local language models with symbolic AI: a knowledge graph and explicit rules that store, relate, and check what the model gathers on each subject.",
+    "Jota es un agente personal que se ejecuta en mi ordenador. Combina modelos de lenguaje locales con IA simbólica: un grafo de conocimiento y reglas explícitas que guardan, relacionan y verifican lo que el modelo reúne sobre cada tema."
+  ],
+  "IA simbólica": [
+    "Symbolic AI",
+    "IA simbólica"
+  ],
+  "Jota, o agente principal": [
+    "Jota, the main agent",
+    "Jota, el agente principal"
+  ],
+  "O projeto começou com a vontade de executar modelos de linguagem localmente e virou uma plataforma com vários agentes. O Jota é o agente principal: conversa comigo, entende o pedido, consulta a memória, usa as ferramentas e orquestra os agentes de memória e pesquisa.": [
+    "The project started with the wish to run language models locally and became a platform with several agents. Jota is the main agent: it talks to me, understands the request, consults the memory, uses the tools, and orchestrates the memory and research agents.",
+    "El proyecto comenzó con las ganas de ejecutar modelos de lenguaje localmente y se convirtió en una plataforma con varios agentes. Jota es el agente principal: conversa conmigo, entiende la petición, consulta la memoria, usa las herramientas y orquesta a los agentes de memoria e investigación."
+  ],
+  "Esses agentes trabalham como subagentes, cada um com uma responsabilidade pequena e bem definida:": [
+    "These agents work as subagents, each with a small, well-defined responsibility:",
+    "Estos agentes trabajan como subagentes, cada uno con una responsabilidad pequeña y bien definida:"
+  ],
+  "Memória: a subconsciência extrai o conhecimento das conversas, o conexão cerebral encontra relações entre os assuntos e o intérprete separa os fatos que respondem à pergunta.": [
+    "Memory: the subconscious extracts knowledge from conversations, the brain connection agent finds relationships between subjects, and the interpreter selects the facts that answer the question.",
+    "Memoria: la subconsciencia extrae el conocimiento de las conversaciones, el agente de conexión cerebral encuentra relaciones entre los temas y el intérprete separa los hechos que responden a la pregunta."
+  ],
+  "Pesquisa: o pesquisador busca em fontes públicas o que falta na memória e o curador da biblioteca indica livros quando o Jota não sabe responder.": [
+    "Research: the researcher looks in public sources for what is missing from memory, and the library curator suggests books when Jota cannot answer.",
+    "Investigación: el investigador busca en fuentes públicas lo que falta en la memoria y el curador de la biblioteca sugiere libros cuando Jota no sabe responder."
+  ],
+  "Há ainda o maker, um perfil separado para modelar peças 3D no FreeCAD e simular mecanismos no MuJoCo.": [
+    "There is also maker, a separate profile for modeling 3D parts in FreeCAD and simulating mechanisms in MuJoCo.",
+    "También está maker, un perfil independiente para modelar piezas 3D en FreeCAD y simular mecanismos en MuJoCo."
+  ],
+  "Modelos locais, vários comportamentos": [
+    "Local models, many behaviors",
+    "Modelos locales, varios comportamientos"
+  ],
+  "Dois modelos dividem o trabalho, ambos executados pelo Ollama. O qwen3:8b atende o Jota, o maker e os agentes de memória e pesquisa, além de resumir as conversas. O qwen2.5-coder:7b é o modelo dos perfis de programação e documentação.": [
+    "Two models share the work, both running on Ollama. qwen3:8b serves Jota, maker, and the memory and research agents, and also summarizes the conversations. qwen2.5-coder:7b is the model for the programming and documentation profiles.",
+    "Dos modelos se reparten el trabajo, ambos ejecutados con Ollama. qwen3:8b atiende a Jota, a maker y a los agentes de memoria e investigación, y además resume las conversaciones. qwen2.5-coder:7b es el modelo de los perfiles de programación y documentación."
+  ],
+  "O comportamento de cada agente é definido por configuração: prompt, temperatura, ferramentas permitidas, quantidade máxima de passos e formato de saída. Isso permite especializar agentes sem precisar de um modelo diferente para cada tarefa.": [
+    "Each agent’s behavior is defined through configuration: prompt, temperature, allowed tools, maximum number of steps, and output format. This makes it possible to specialize agents without needing a different model for each task.",
+    "El comportamiento de cada agente se define por configuración: prompt, temperatura, herramientas permitidas, número máximo de pasos y formato de salida. Así es posible especializar agentes sin necesitar un modelo distinto para cada tarea."
+  ],
+  "Arquitetura de orquestração própria": [
+    "Custom orchestration architecture",
+    "Arquitectura de orquestación propia"
+  ],
+  "Cada mensagem passa por um fluxo que eu mesmo desenhei. Primeiro, o Jota verifica se o grafo já tem uma resposta conferida. Quando tem, ela é montada direto dos dados, sem chamar o modelo.": [
+    "Each message goes through a flow I designed myself. First, Jota checks whether the graph already holds a verified answer. If so, the answer is built directly from the data, without calling the model.",
+    "Cada mensaje pasa por un flujo que yo mismo diseñé. Primero, Jota comprueba si el grafo ya tiene una respuesta verificada. Si la tiene, la monta directamente con los datos, sin llamar al modelo."
+  ],
+  "Quando não tem, o Jota reúne o histórico da conversa e o que a memória encontrou sobre o assunto. O intérprete separa os fatos úteis, e o código confere se cada um está mesmo na fonte indicada. O resultado é um roteiro com o que foi perguntado, os fatos e o que ainda falta.": [
+    "If not, Jota gathers the conversation history and what the memory found on the subject. The interpreter selects the useful facts, and the code checks that each one is really in the source it points to. The result is an outline with the question, the facts, and what is still missing.",
+    "Si no la tiene, Jota reúne el historial de la conversación y lo que la memoria encontró sobre el tema. El intérprete separa los hechos útiles y el código comprueba que cada uno esté realmente en la fuente indicada. El resultado es un guion con lo que se preguntó, los hechos y lo que todavía falta."
+  ],
+  "Depois, um decisor escolhe entre responder e usar uma ferramenta. Regras fixas vêm primeiro e o modelo só decide os casos que elas não cobrem, sempre em um formato estruturado. A conversa é salva e, em segundo plano, a subconsciência extrai dela novos conhecimentos para o grafo.": [
+    "Then a decision step chooses between answering and using a tool. Fixed rules come first, and the model only decides the cases they do not cover, always in a structured format. The conversation is saved and, in the background, the subconscious extracts new knowledge from it for the graph.",
+    "Después, un decisor elige entre responder y usar una herramienta. Las reglas fijas van primero y el modelo solo decide los casos que estas no cubren, siempre en un formato estructurado. La conversación se guarda y, en segundo plano, la subconsciencia extrae de ella nuevos conocimientos para el grafo."
+  ],
+  "Harness: ferramentas e limites por agente": [
+    "Harness: tools and limits per agent",
+    "Harness: herramientas y límites por agente"
+  ],
+  "Cada perfil possui um harness definido em TOML, que determina quais ferramentas o agente pode utilizar e quantos passos pode executar.": [
+    "Each profile has a harness defined in TOML, which determines which tools the agent may use and how many steps it can take.",
+    "Cada perfil tiene un harness definido en TOML, que determina qué herramientas puede usar el agente y cuántos pasos puede ejecutar."
+  ],
+  "O Jota encadeia até oito operações por mensagem e o maker, até doze. Os demais agentes não recebem ferramentas: apenas analisam ou transformam o conteúdo que lhes é entregue.": [
+    "Jota chains up to eight operations per message, and maker up to twelve. The other agents receive no tools: they only analyze or transform the content they are given.",
+    "Jota encadena hasta ocho operaciones por mensaje y maker, hasta doce. Los demás agentes no reciben herramientas: solo analizan o transforman el contenido que se les entrega."
+  ],
+  "Durante uma conversa, o modelo recebe uma janela com as últimas mensagens, dez por padrão, combinada com um resumo acumulado do histórico anterior.": [
+    "During a conversation, the model receives a window with the latest messages, ten by default, combined with a running summary of the earlier history.",
+    "Durante una conversación, el modelo recibe una ventana con los últimos mensajes, diez por defecto, combinada con un resumen acumulado del historial anterior."
+  ],
+  "Relações que viram memória, sem retreinar o modelo": [
+    "Relationships that become memory, without retraining the model",
+    "Relaciones que se convierten en memoria, sin reentrenar el modelo"
+  ],
+  "Um modelo de linguagem sabe apenas o que viu no treinamento. Em vez de treiná-lo de novo a cada assunto, eu guardo o conhecimento fora dele, em um grafo no Neo4j. Conversas, notícias e livros viram temas, pessoas, instituições e conceitos ligados entre si.": [
+    "A language model only knows what it saw during training. Instead of training it again for every subject, I keep the knowledge outside it, in a Neo4j graph. Conversations, news, and books become topics, people, institutions, and concepts linked to one another.",
+    "Un modelo de lenguaje solo sabe lo que vio durante el entrenamiento. En lugar de volver a entrenarlo con cada tema, guardo el conocimiento fuera de él, en un grafo en Neo4j. Conversaciones, noticias y libros se convierten en temas, personas, instituciones y conceptos conectados entre sí."
+  ],
+  "Com o tempo, cada informação nova pode se conectar ao que já existia. Uma notícia de hoje pode se ligar a um conceito de um livro ou a um tema de outra conversa, e a memória cresce em quantidade e em relações. O modelo continua o mesmo: o que muda é o contexto que ele recebe na hora de responder.": [
+    "Over time, each new piece of information can connect to what was already there. Today’s news can link to a concept from a book or to a topic from another conversation, so the memory grows in both volume and relationships. The model stays the same: what changes is the context it receives when answering.",
+    "Con el tiempo, cada información nueva puede conectarse con lo que ya existía. Una noticia de hoy puede enlazarse con un concepto de un libro o con un tema de otra conversación, y la memoria crece en cantidad y en relaciones. El modelo sigue siendo el mismo: lo que cambia es el contexto que recibe al responder."
+  ],
+  "Essa é a parte simbólica do projeto. As relações têm tipo e regras explícitas, posso consultá-las e corrigi-las, e cada conhecimento extraído das conversas tem um estado: hipótese, pesquisado, verificado ou rejeitado. O que o modelo extrai entra como hipótese e só passa a valer como verdade com uma fonte. Na dúvida, o agente não cria a ligação.": [
+    "This is the symbolic part of the project. Relationships have explicit types and rules, I can query and correct them, and each piece of knowledge extracted from conversations has a state: hypothesis, researched, verified, or rejected. What the model extracts enters as a hypothesis and only counts as true once it has a source. When in doubt, the agent does not create the link.",
+    "Esta es la parte simbólica del proyecto. Las relaciones tienen tipos y reglas explícitas, puedo consultarlas y corregirlas, y cada conocimiento extraído de las conversaciones tiene un estado: hipótesis, investigado, verificado o rechazado. Lo que el modelo extrae entra como hipótesis y solo pasa a valer como verdad con una fuente. Ante la duda, el agente no crea el enlace."
+  ],
+  "Ferramentas próprias e segurança": [
+    "Custom tools and security",
+    "Herramientas propias y seguridad"
+  ],
+  "O Jota trabalha com arquivos, terminal, GitHub e uma biblioteca que funciona offline. Como ele lê conteúdo de fora e consegue alterar coisas, a proteção principal está no código, e não no prompt.": [
+    "Jota works with files, the terminal, GitHub, and a library that works offline. Because it reads outside content and can change things, the main protection lives in the code, not in the prompt.",
+    "Jota trabaja con archivos, terminal, GitHub y una biblioteca que funciona sin conexión. Como lee contenido externo y puede modificar cosas, la protección principal está en el código y no en el prompt."
+  ],
+  "Cada ação é classificada como livre, sujeita a confirmação ou proibida. Alterar arquivos ou publicar algo fora do computador exige um código de uso único, informado por mim.": [
+    "Every action is classified as allowed, requiring confirmation, or forbidden. Changing files or publishing anything outside the computer requires a single-use code that I provide.",
+    "Cada acción se clasifica como libre, sujeta a confirmación o prohibida. Modificar archivos o publicar algo fuera del ordenador exige un código de un solo uso, que introduzco yo."
+  ],
+  "Os comandos do terminal rodam isolados com bubblewrap: sem rede, com o projeto somente para leitura e com limites de tempo, memória e saída.": [
+    "Terminal commands run isolated with bubblewrap: no network, the project mounted read-only, and limits on time, memory, and output.",
+    "Los comandos del terminal se ejecutan aislados con bubblewrap: sin red, con el proyecto en solo lectura y con límites de tiempo, memoria y salida."
+  ],
+  "O acesso a arquivos fica restrito à pasta de trabalho, e as credenciais são bloqueadas e mascaradas nas respostas e nos logs.": [
+    "File access is restricted to the workspace, and credentials are blocked and masked in answers and logs.",
+    "El acceso a archivos se limita a la carpeta de trabajo, y las credenciales se bloquean y se enmascaran en las respuestas y en los logs."
+  ],
+  "Textos vindos de sites e documentos são tratados como dados, nunca como ordens.": [
+    "Text from websites and documents is treated as data, never as instructions.",
+    "Los textos procedentes de sitios web y documentos se tratan como datos, nunca como órdenes."
+  ],
+  "Nenhuma dessas medidas elimina por completo o risco de injeção de prompt, e essa limitação está registrada no projeto.": [
+    "None of these measures fully eliminates the risk of prompt injection, and that limitation is documented in the project.",
+    "Ninguna de estas medidas elimina por completo el riesgo de inyección de prompt, y esa limitación está documentada en el proyecto."
+  ],
+  "Clean Architecture e decisões registradas": [
+    "Clean Architecture and documented decisions",
+    "Clean Architecture y decisiones documentadas"
+  ],
+  "O código segue a Clean Architecture: as regras ficam no centro e a tecnologia, na borda. PostgreSQL, Neo4j, Ollama e as interfaces podem mudar sem que eu precise reescrever as regras do agente. Os perfis em TOML completam essa separação, porque o comportamento de cada agente fica fora do código.": [
+    "The code follows Clean Architecture: the rules sit at the center and the technology at the edge. PostgreSQL, Neo4j, Ollama, and the interfaces can change without my having to rewrite the agent’s rules. The TOML profiles complete this separation, because each agent’s behavior stays outside the code.",
+    "El código sigue la Clean Architecture: las reglas están en el centro y la tecnología, en el borde. PostgreSQL, Neo4j, Ollama y las interfaces pueden cambiar sin que tenga que reescribir las reglas del agente. Los perfiles en TOML completan esta separación, porque el comportamiento de cada agente queda fuera del código."
+  ],
+  "O projeto já soma 26 ADRs, entre decisões aceitas e propostas. Eles contam como a ideia evoluiu: da escolha dos bancos e da inferência local à base de conhecimento com fonte verificada, às políticas de segurança, à biblioteca offline e ao intérprete entre a memória e o Jota.": [
+    "The project now has 26 ADRs, including accepted and proposed decisions. They tell how the idea evolved: from choosing the databases and local inference to the knowledge base with verified sources, the security policies, the offline library, and the interpreter between the memory and Jota.",
+    "El proyecto ya suma 26 ADR, entre decisiones aceptadas y propuestas. Cuentan cómo evolucionó la idea: desde la elección de las bases de datos y la inferencia local hasta la base de conocimiento con fuentes verificadas, las políticas de seguridad, la biblioteca sin conexión y el intérprete entre la memoria y Jota."
+  ],
+  "Fonte: NYU Shanghai, com dados do Financial Times ↗": [
+    "Source: NYU Shanghai, citing the Financial Times ↗",
+    "Fuente: NYU Shanghai, con datos del Financial Times ↗"
+  ],
+  "Modelos locais e pagos, cada um no seu papel": [
+    "Local and paid models, each in its own role",
+    "Modelos locales y de pago, cada uno en su papel"
+  ],
+  "Grandes empresas também estão testando uma abordagem mista: modelos abertos, que podem rodar em infraestrutura própria, para as tarefas do dia a dia, e modelos pagos mais avançados para as tarefas complexas. Segundo uma reportagem do Financial Times de setembro de 2026, Tinder, PNC, CH Robinson e Siemens falaram recentemente sobre o uso de modelos abertos.": [
+    "Large companies are also testing a mixed approach: open models, which can run on their own infrastructure, for everyday tasks, and more advanced paid models for complex ones. According to a September 2026 Financial Times report, Tinder, PNC, CH Robinson, and Siemens have recently talked about using open models.",
+    "Las grandes empresas también están probando un enfoque mixto: modelos abiertos, que pueden ejecutarse en infraestructura propia, para las tareas del día a día, y modelos de pago más avanzados para las tareas complejas. Según un reportaje del Financial Times de septiembre de 2026, Tinder, PNC, CH Robinson y Siemens han hablado recientemente del uso de modelos abiertos."
+  ],
+  "O principal motivo é o custo. Resumir um texto, classificar uma mensagem ou responder a uma dúvida simples nem sempre exige o modelo mais caro. Deixar esse volume com modelos menores ajuda a diminuir as despesas e reserva o investimento para os problemas que realmente precisam de mais capacidade. A conta também inclui hospedar, proteger e manter o modelo.": [
+    "The main reason is cost. Summarizing a text, classifying a message, or answering a simple question does not always require the most expensive model. Leaving that volume to smaller models helps reduce spending and saves the budget for problems that truly need more capability. The math also includes hosting, securing, and maintaining the model.",
+    "El motivo principal es el coste. Resumir un texto, clasificar un mensaje o responder a una duda sencilla no siempre exige el modelo más caro. Dejar ese volumen a modelos más pequeños ayuda a reducir los gastos y reserva la inversión para los problemas que realmente necesitan más capacidad. La cuenta también incluye alojar, proteger y mantener el modelo."
+  ],
+  "O Jota me permite estudar o lado local dessa combinação na prática: o que um modelo de 8 bilhões de parâmetros resolve bem com boa memória e regras claras, e em que momento vale a pena recorrer a um modelo maior.": [
+    "Jota lets me study the local side of this combination in practice: what an 8-billion-parameter model handles well with good memory and clear rules, and when it is worth turning to a larger model.",
+    "Jota me permite estudiar en la práctica el lado local de esta combinación: qué resuelve bien un modelo de 8000 millones de parámetros con buena memoria y reglas claras, y en qué momento vale la pena recurrir a un modelo mayor."
+  ],
+  "O Jota roda no meu computador e orquestra agentes de memória e pesquisa, com modelos locais e um grafo de conhecimento que cresce com o uso.": [
+    "Jota runs on my computer and orchestrates memory and research agents, with local models and a knowledge graph that grows with use.",
+    "Jota se ejecuta en mi ordenador y orquesta agentes de memoria e investigación, con modelos locales y un grafo de conocimiento que crece con el uso."
+  ],
+  "Desenvolvo este projeto como uma plataforma experimental de agentes de IA para uso no meu próprio ambiente de desenvolvimento. A proposta não é apenas conversar com um modelo local, mas construir toda a infraestrutura necessária ao redor dele: orquestração, memória, recuperação de contexto, ferramentas, segurança, interfaces e integração com projetos.": [
+    "I develop this project as an experimental AI agent platform for use in my own development environment. The goal is not just to chat with a local model, but to build all the infrastructure it needs: orchestration, memory, context retrieval, tools, security, interfaces, and project integration.",
+    "Desarrollo este proyecto como una plataforma experimental de agentes de IA para usarla en mi propio entorno de desarrollo. La propuesta no es solo conversar con un modelo local, sino construir toda la infraestructura que necesita a su alrededor: orquestación, memoria, recuperación de contexto, herramientas, seguridad, interfaces e integración con proyectos."
+  ],
+  "O núcleo foi desenvolvido em Python com arquitetura própria, sem depender de frameworks como LangChain, LangGraph, CrewAI ou AutoGen. As decisões mais importantes do projeto foram registradas em ADRs para manter explícitos os motivos, alternativas avaliadas e riscos técnicos de cada escolha.": [
+    "The core was built in Python with its own architecture, without depending on frameworks such as LangChain, LangGraph, CrewAI, or AutoGen. The project’s most important decisions were recorded in ADRs to keep the reasons, alternatives considered, and technical risks of each choice explicit.",
+    "El núcleo se desarrolló en Python con una arquitectura propia, sin depender de frameworks como LangChain, LangGraph, CrewAI o AutoGen. Las decisiones más importantes del proyecto se registraron en ADR para dejar explícitos los motivos, las alternativas evaluadas y los riesgos técnicos de cada elección."
+  ],
+  "PostgreSQL como memória durável": [
+    "PostgreSQL as durable memory",
+    "PostgreSQL como memoria duradera"
+  ],
+  "As conversas são persistidas no PostgreSQL, que funciona como fonte de verdade do histórico. Além das mensagens do usuário e do agente, são armazenados dados como agente utilizado, chat, assunto, data e identificadores de requisição.": [
+    "Conversations are stored in PostgreSQL, which serves as the source of truth for the history. Besides the user and agent messages, it stores data such as the agent used, chat, subject, date, and request identifiers.",
+    "Las conversaciones se guardan en PostgreSQL, que funciona como fuente de verdad del historial. Además de los mensajes del usuario y del agente, se almacenan datos como el agente utilizado, el chat, el tema, la fecha y los identificadores de la petición."
+  ],
+  "Essa decisão surgiu da necessidade de preservar conversas entre reinicializações e permitir buscas e filtros. Antes de escolher PostgreSQL, considerei alternativas como JSON, SQLite e Redis.": [
+    "This decision came from the need to preserve conversations between restarts and to allow searches and filters. Before choosing PostgreSQL, I considered alternatives such as JSON, SQLite, and Redis.",
+    "Esta decisión surgió de la necesidad de conservar las conversaciones entre reinicios y permitir búsquedas y filtros. Antes de elegir PostgreSQL, consideré alternativas como JSON, SQLite y Redis."
+  ],
+  "Contexto curto sem perder o histórico": [
+    "Short context without losing the history",
+    "Contexto corto sin perder el historial"
+  ],
+  "Quando mensagens deixam a janela ativa, o próprio LLM atualiza o resumo, preservando fatos, decisões, preferências e pendências. As mensagens originais continuam armazenadas no PostgreSQL; o resumo funciona como uma representação compacta do contexto anterior.": [
+    "When messages leave the active window, the LLM itself updates the summary, preserving facts, decisions, preferences, and pending items. The original messages remain stored in PostgreSQL; the summary works as a compact representation of the earlier context.",
+    "Cuando los mensajes salen de la ventana activa, el propio LLM actualiza el resumen y conserva hechos, decisiones, preferencias y pendientes. Los mensajes originales siguen almacenados en PostgreSQL; el resumen funciona como una representación compacta del contexto anterior."
+  ],
+  "Interface web, terminal e IDE": [
+    "Web interface, terminal, and IDE",
+    "Interfaz web, terminal e IDE"
+  ],
+  "A interface web foi construída com NiceGUI para manter o projeto predominantemente em Python, sem exigir um frontend separado apenas para uso local.": [
+    "The web interface was built with NiceGUI to keep the project mostly in Python, without requiring a separate frontend just for local use.",
+    "La interfaz web se construyó con NiceGUI para mantener el proyecto mayoritariamente en Python, sin exigir un frontend separado solo para uso local."
+  ],
+  "O sistema também pode ser utilizado pelo terminal, API e integração com IDE, aproximando os agentes do ambiente onde o desenvolvimento realmente acontece.": [
+    "The system can also be used through the terminal, an API, and IDE integration, bringing the agents closer to where development actually happens.",
+    "El sistema también puede usarse desde el terminal, la API y la integración con el IDE, lo que acerca los agentes al entorno donde el desarrollo realmente ocurre."
+  ],
+  "Observabilidade do próprio agente": [
+    "Observing the agent itself",
+    "Observabilidad del propio agente"
+  ],
+  "O ambiente mede separadamente latência de geração textual e tempo gasto nas decisões de ação, mantendo métricas p50 e p95 das execuções recentes. Também são acompanhados consumo de RAM e VRAM.": [
+    "The environment separately measures text generation latency and the time spent on action decisions, keeping p50 and p95 metrics for recent runs. RAM and VRAM usage are also monitored.",
+    "El entorno mide por separado la latencia de generación de texto y el tiempo dedicado a las decisiones de acción, con métricas p50 y p95 de las ejecuciones recientes. También se supervisa el consumo de RAM y VRAM."
+  ],
+  "Ainda existem pontos a evoluir: não há fallback automático entre modelos, retry geral de inferência nem histórico completo de cada tool call. Essas limitações são tratadas como oportunidades de evolução da plataforma.": [
+    "There is still room to evolve: there is no automatic fallback between models, general inference retry, or complete history of each tool call. These limitations are treated as opportunities to evolve the platform.",
+    "Todavía hay puntos por mejorar: no hay fallback automático entre modelos, reintento general de inferencia ni historial completo de cada tool call. Estas limitaciones se tratan como oportunidades de evolución de la plataforma."
+  ],
+  "Por que executar localmente": [
+    "Why run locally",
+    "Por qué ejecutar localmente"
+  ],
+  "Privacidade e custo de inferência foram fatores importantes na escolha do Ollama. Conversas, contexto de projetos, embeddings e inferência podem permanecer dentro do ambiente local sem depender obrigatoriamente de APIs externas.": [
+    "Privacy and inference cost were important factors in choosing Ollama. Conversations, project context, embeddings, and inference can stay within the local environment without necessarily depending on external APIs.",
+    "La privacidad y el coste de inferencia fueron factores importantes en la elección de Ollama. Las conversaciones, el contexto de los proyectos, los embeddings y la inferencia pueden permanecer en el entorno local sin depender obligatoriamente de API externas."
+  ],
+  "A execução local também torna visíveis decisões que normalmente ficam escondidas atrás de uma API: consumo de VRAM, quantização, cold start, tamanho de contexto e concorrência passam a fazer parte da arquitetura.": [
+    "Running locally also exposes decisions that are usually hidden behind an API: VRAM usage, quantization, cold start, context size, and concurrency become part of the architecture.",
+    "La ejecución local también hace visibles decisiones que normalmente quedan ocultas detrás de una API: el consumo de VRAM, la cuantización, el cold start, el tamaño del contexto y la concurrencia pasan a formar parte de la arquitectura."
+  ],
+  "Um laboratório para arquitetura de IA": [
+    "A laboratory for AI architecture",
+    "Un laboratorio para arquitectura de IA"
+  ],
+  "O valor deste projeto está menos em criar mais uma interface de chat e mais em experimentar os componentes necessários para que agentes sejam realmente úteis: memória, contexto, recuperação, ferramentas, permissões, arquitetura de software e observabilidade.": [
+    "The value of this project lies less in creating yet another chat interface and more in experimenting with the components agents need to be truly useful: memory, context, retrieval, tools, permissions, software architecture, and observability.",
+    "El valor de este proyecto está menos en crear otra interfaz de chat y más en experimentar con los componentes necesarios para que los agentes sean realmente útiles: memoria, contexto, recuperación, herramientas, permisos, arquitectura de software y observabilidad."
+  ],
+  "Ele funciona como meu laboratório para estudar como modelos de linguagem podem participar de atividades reais de desenvolvimento mantendo controle sobre os dados, as ferramentas disponíveis e as decisões tomadas pelo sistema.": [
+    "It works as my laboratory for studying how language models can take part in real development activities while I keep control over the data, the available tools, and the decisions made by the system.",
+    "Funciona como mi laboratorio para estudiar cómo los modelos de lenguaje pueden participar en actividades reales de desarrollo manteniendo el control sobre los datos, las herramientas disponibles y las decisiones que toma el sistema."
+  ],
+  "Cloud: Administração de Ambientes em Nuvem": [
+    "Cloud Environment Administration",
+    "Cloud: Administración de Entornos en la Nube"
+  ],
+  "Infraestrutura": [
+    "Infrastructure",
+    "Infraestructura"
+  ],
+  "Inteligência Artificial": [
+    "Artificial Intelligence",
+    "Inteligencia Artificial"
+  ],
+  "Terraform na Prática - Especialista em Provisionamento Cloud na GCP": [
+    "Terraform in Practice - Cloud Provisioning Specialist on GCP",
+    "Terraform en la Práctica - Especialista en Aprovisionamiento Cloud en GCP"
+  ],
+  "Terraform na Prática - Especialista em Provisionamento Cloud na AWS": [
+    "Terraform in Practice - Cloud Provisioning Specialist on AWS",
+    "Terraform en la Práctica - Especialista en Aprovisionamiento Cloud en AWS"
+  ],
+  "LLMs Open Source: Do Zero ao Seu Primeiro Modelo Corporativo": [
+    "Open Source LLMs: From Zero to Your First Corporate Model",
+    "LLMs Open Source: De Cero a Tu Primer Modelo Corporativo"
+  ],
+  "SLM: IA Local com Qwen - Reduzindo Custos e Protegendo Dados": [
+    "SLM: Local AI with Qwen - Reducing Costs and Protecting Data",
+    "SLM: IA Local con Qwen - Reduciendo Costes y Protegiendo Datos"
+  ],
+  "Alerta de Monitoramento Único": [
+    "Unified Monitoring Alert",
+    "Alerta de Monitorización Única"
+  ],
+  "Alerta de Monitoramento Único · Rafael Batista": [
+    "Unified Monitoring Alert · Rafael Batista",
+    "Alerta de Monitorización Única · Rafael Batista"
+  ],
+  "Dashboards": [
+    "Dashboards",
+    "Dashboards"
+  ],
+  "Alertas por e-mail": [
+    "Email alerts",
+    "Alertas por correo"
+  ],
+  "O desafio": [
+    "The challenge",
+    "El desafío"
+  ],
+  "Um único e-mail, só quando é preciso": [
+    "A single email, only when needed",
+    "Un único correo, solo cuando hace falta"
+  ],
+  "Sistema que reúne em um único e-mail os alertas que cada usuário escolhe receber, com valores e condições definidos por ele, e apresenta os dados do Amazon Redshift em dashboards.": [
+    "A system that gathers the alerts each user chooses to receive into a single email, with values and conditions they define, and presents Amazon Redshift data in dashboards.",
+    "Sistema que reúne en un único correo las alertas que cada usuario elige recibir, con valores y condiciones definidos por él, y presenta los datos de Amazon Redshift en dashboards."
+  ],
+  "Mais de 60 alertas chegavam por e-mail todos os dias. Com esse volume, ficava inviável acompanhar cada mensagem e perceber o que realmente precisava de atenção.": [
+    "More than 60 alerts arrived by email every day. At that volume, it was not feasible to follow each message and notice what really needed attention.",
+    "Más de 60 alertas llegaban por correo todos los días. Con ese volumen, era inviable seguir cada mensaje y detectar lo que realmente necesitaba atención."
+  ],
+  "Era preciso inverter a lógica: em vez de todos receberem tudo, cada pessoa deveria escolher o que acompanhar e a partir de qual valor ser avisada.": [
+    "The logic had to be reversed: instead of everyone receiving everything, each person should choose what to follow and the value from which to be notified.",
+    "Había que invertir la lógica: en lugar de que todos recibieran todo, cada persona debía elegir qué seguir y a partir de qué valor recibir el aviso."
+  ],
+  "Desenvolvi o projeto sozinho, de ponta a ponta: a análise dos dados, a API, os dashboards, o motor de alertas, o envio dos e-mails, os logs e todo o controle de acesso.": [
+    "I developed the project on my own, end to end: the data analysis, the API, the dashboards, the alert engine, the email delivery, the logs, and all of the access control.",
+    "Desarrollé el proyecto solo, de principio a fin: el análisis de los datos, la API, los dashboards, el motor de alertas, el envío de los correos, los logs y todo el control de acceso."
+  ],
+  "O que o sistema monitora": [
+    "What the system monitors",
+    "Qué supervisa el sistema"
+  ],
+  "Faturamento": [
+    "Revenue",
+    "Facturación"
+  ],
+  "Estoque": [
+    "Inventory",
+    "Inventario"
+  ],
+  "Padronização e alterações no cadastro de produtos": [
+    "Product standardization and changes to product records",
+    "Estandarización y cambios en el registro de productos"
+  ],
+  "Alterações de valores": [
+    "Changes in values",
+    "Cambios de valores"
+  ],
+  "Alterações de embalagem": [
+    "Packaging changes",
+    "Cambios de envase"
+  ],
+  "A embalagem é um bom exemplo de detalhe que faz diferença. Quando um produto passa de 1 para 5 ou 20 litros, a mudança influencia o estoque, e percebê-la cedo ajuda a evitar erros de interpretação.": [
+    "Packaging is a good example of a detail that matters. When a product goes from 1 to 5 or 20 liters, the change affects inventory, and noticing it early helps prevent misinterpretation.",
+    "El envase es un buen ejemplo de un detalle que marca la diferencia. Cuando un producto pasa de 1 a 5 o 20 litros, el cambio influye en el inventario, y detectarlo pronto ayuda a evitar errores de interpretación."
+  ],
+  "Alertas com as regras de cada usuário": [
+    "Alerts with each user’s own rules",
+    "Alertas con las reglas de cada usuario"
+  ],
+  "Cada usuário escolhe os alertas que deseja receber e define a condição de disparo. Alguns exemplos:": [
+    "Each user chooses the alerts they want to receive and defines the trigger condition. Some examples:",
+    "Cada usuario elige las alertas que desea recibir y define la condición de disparo. Algunos ejemplos:"
+  ],
+  "Queda de faturamento acima de 5%": [
+    "Revenue drop above 5%",
+    "Caída de la facturación superior al 5 %"
+  ],
+  "Alteração de cadastro em mais de 15 produtos": [
+    "Record changes in more than 15 products",
+    "Cambios de registro en más de 15 productos"
+  ],
+  "Qualquer alteração de produto, sem valor mínimo": [
+    "Any product change, with no minimum value",
+    "Cualquier cambio de producto, sin valor mínimo"
+  ],
+  "Também é possível escrever um texto para explicar o alerta e ver uma prévia de como o e-mail vai chegar, para ajustá-lo antes de usar. Depois, o alerta pode ser editado, desativado ou excluído. Quem precisar pode criar mais de uma versão do mesmo alerta, com condições diferentes.": [
+    "Users can also write a text to explain the alert and preview how the email will arrive, so they can adjust it before using it. Later, the alert can be edited, disabled, or deleted. Anyone who needs to can create more than one version of the same alert, with different conditions.",
+    "También es posible escribir un texto para explicar la alerta y ver una vista previa de cómo llegará el correo, para ajustarlo antes de usarla. Después, la alerta puede editarse, desactivarse o eliminarse. Quien lo necesite puede crear más de una versión de la misma alerta, con condiciones diferentes."
+  ],
+  "Quando há alertas, o usuário recebe apenas um e-mail com todos eles reunidos. Quando não há nenhum, nada é enviado. Assim, receber a mensagem já significa que existe algo para verificar.": [
+    "When there are alerts, the user receives just one email with all of them together. When there are none, nothing is sent. Receiving the message therefore already means there is something to check.",
+    "Cuando hay alertas, el usuario recibe un solo correo con todas ellas reunidas. Cuando no hay ninguna, no se envía nada. Así, recibir el mensaje ya significa que hay algo que revisar."
+  ],
+  "API, Redshift e cache com Redis": [
+    "API, Redshift, and caching with Redis",
+    "API, Redshift y caché con Redis"
+  ],
+  "Permissões e registro de ações": [
+    "Permissions and action logs",
+    "Permisos y registro de acciones"
+  ],
+  "O acesso é organizado por setor e por nível de permissão, que definem o que cada pessoa pode ver e fazer. O sistema também registra as ações em log: quem fez o quê e quem liberou cada acesso.": [
+    "Access is organized by department and permission level, which define what each person can see and do. The system also logs actions: who did what and who granted each access.",
+    "El acceso se organiza por departamento y por nivel de permiso, que definen lo que cada persona puede ver y hacer. El sistema también registra las acciones en logs: quién hizo qué y quién concedió cada acceso."
+  ],
+  "O resultado": [
+    "The result",
+    "El resultado"
+  ],
+  "Os vários alertas do dia deram lugar a um único e-mail, montado com os valores e as condições que cada usuário definiu. A quantidade de mensagens diminuiu, e o conteúdo ficou mais relevante para quem recebe.": [
+    "The many daily alerts gave way to a single email, built with the values and conditions each user defined. The number of messages went down, and the content became more relevant to the people receiving it.",
+    "Las numerosas alertas del día dieron paso a un único correo, elaborado con los valores y las condiciones que cada usuario definió. La cantidad de mensajes disminuyó y el contenido se volvió más relevante para quien lo recibe."
+  ],
+  "Controle de acesso": [
+    "Access control",
+    "Control de acceso"
+  ],
+  "Curso AWS Certified SysOps Administrator": [
+    "AWS Certified SysOps Administrator course",
+    "Curso AWS Certified SysOps Administrator"
+  ],
+  "Laboratório local que coleta dados climáticos históricos e os transforma, com Spark, em indicadores diários e móveis de temperatura e precipitação.": [
+    "Local laboratory that collects historical climate data and uses Spark to turn it into daily and moving indicators of temperature and precipitation.",
+    "Laboratorio local que recopila datos climáticos históricos y los transforma, con Spark, en indicadores diarios y móviles de temperatura y precipitación."
+  ],
+  "Dados climáticos parecem simples até surgirem horas ausentes, unidades diferentes, correções da fonte e cidades em fusos horários distintos. O ClimateWatch é um laboratório para estudar como tratar essas situações sem perder a origem de cada informação.": [
+    "Climate data looks simple until missing hours, different units, source corrections, and cities in different time zones show up. ClimateWatch is a laboratory for studying how to handle these situations without losing the origin of each piece of information.",
+    "Los datos climáticos parecen simples hasta que aparecen horas ausentes, unidades diferentes, correcciones de la fuente y ciudades en zonas horarias distintas. ClimateWatch es un laboratorio para estudiar cómo tratar estas situaciones sin perder el origen de cada información."
+  ],
+  "Como os dados fluem": [
+    "How the data flows",
+    "Cómo fluyen los datos"
+  ],
+  "A coleta consulta a API da Open-Meteo para São Paulo, Recife e Manaus somente quando eu a inicio. Cada resposta é guardada como foi recebida, com um hash SHA-256 e um registro de proveniência.": [
+    "Collection queries the Open-Meteo API for São Paulo, Recife, and Manaus only when I start it. Each response is stored as received, with a SHA-256 hash and a provenance record.",
+    "La recopilación consulta la API de Open-Meteo para São Paulo, Recife y Manaos solo cuando yo la inicio. Cada respuesta se guarda tal como se recibió, con un hash SHA-256 y un registro de procedencia."
+  ],
+  "O Spark Declarative Pipelines lê esses arquivos sem acessar a internet e monta três camadas:": [
+    "Spark Declarative Pipelines reads these files without accessing the internet and builds three layers:",
+    "Spark Declarative Pipelines lee estos archivos sin acceder a internet y construye tres capas:"
+  ],
+  "Bronze: os dados originais e sua proveniência.": [
+    "Bronze: the original data and its provenance.",
+    "Bronze: los datos originales y su procedencia."
+  ],
+  "Silver: uma linha por hora, com unidades convertidas, revisões resolvidas e linhas rejeitadas separadas com o motivo.": [
+    "Silver: one row per hour, with converted units, resolved revisions, and rejected rows kept apart with the reason.",
+    "Silver: una fila por hora, con unidades convertidas, revisiones resueltas y filas rechazadas separadas con su motivo."
+  ],
+  "Gold: resumo diário, janela móvel de 24 horas e ranking dos dias completos.": [
+    "Gold: daily summary, 24-hour moving window, and a ranking of complete days.",
+    "Gold: resumen diario, ventana móvil de 24 horas y clasificación de los días completos."
+  ],
+  "Um painel local consulta a camada Gold, com filtros por cidade e período.": [
+    "A local dashboard queries the Gold layer, with filters by city and period.",
+    "Un panel local consulta la capa Gold, con filtros por ciudad y período."
+  ],
+  "Decisões que orientam o projeto": [
+    "Decisions that guide the project",
+    "Decisiones que orientan el proyecto"
+  ],
+  "Escolhi o processamento em lote e registrei o motivo em um ADR: a fonte oferece consultas históricas, e o Kafka traria mais operação sem uma necessidade real de baixa latência.": [
+    "I chose batch processing and recorded the reason in an ADR: the source offers historical queries, and Kafka would bring more operational work without a real need for low latency.",
+    "Elegí el procesamiento por lotes y registré el motivo en un ADR: la fuente ofrece consultas históricas, y Kafka añadiría más operación sin una necesidad real de baja latencia."
+  ],
+  "São Paulo e Manaus estão em fusos diferentes. Por isso, cada registro guarda o horário local e o horário em UTC, uma referência única para todas as cidades. O total do dia é calculado da meia-noite à meia-noite no horário de cada cidade.": [
+    "São Paulo and Manaus are in different time zones. Each record therefore keeps both the local time and the time in UTC, a single reference for all cities. The daily total is calculated from midnight to midnight in each city’s local time.",
+    "São Paulo y Manaos están en zonas horarias diferentes. Por eso, cada registro guarda la hora local y la hora en UTC, una referencia única para todas las ciudades. El total del día se calcula de medianoche a medianoche en la hora local de cada ciudad."
+  ],
+  "Resultados e limites": [
+    "Results and limits",
+    "Resultados y límites"
+  ],
+  "O laboratório pode ser reprocessado a partir dos arquivos guardados e tem uma demonstração que funciona sem internet, com dados sintéticos. Os indicadores mostram quantas horas foram observadas, para que uma lacuna não pareça falta de chuva.": [
+    "The laboratory can be reprocessed from the stored files and has a demo that works offline with synthetic data. The indicators show how many hours were observed, so a gap does not look like a lack of rain.",
+    "El laboratorio puede reprocesarse a partir de los archivos guardados y tiene una demostración que funciona sin internet, con datos sintéticos. Los indicadores muestran cuántas horas se observaron, para que un vacío no parezca falta de lluvia."
+  ],
+  "É um projeto de estudo com dados históricos. Ele não faz previsão do tempo nem emite alertas oficiais.": [
+    "It is a study project with historical data. It does not forecast the weather or issue official alerts.",
+    "Es un proyecto de estudio con datos históricos. No hace pronósticos del tiempo ni emite alertas oficiales."
+  ],
+  "Laboratório de engenharia de dados com pagamentos fictícios, do Kafka ao dashboard, em que cada resultado pode ser reproduzido e conferido.": [
+    "Data engineering laboratory with fictitious payments, from Kafka to the dashboard, where every result can be reproduced and checked.",
+    "Laboratorio de ingeniería de datos con pagos ficticios, de Kafka al dashboard, en el que cada resultado puede reproducirse y comprobarse."
+  ],
+  "Como ter certeza de que nenhum evento se perdeu ou foi alterado no caminho entre o Kafka e o dashboard? O PixGuard AI estuda essa pergunta com pagamentos sintéticos: o mesmo lote passa por dois caminhos, e os resultados precisam ser iguais.": [
+    "How can you be sure that no event was lost or changed on the way from Kafka to the dashboard? PixGuard AI studies this question with synthetic payments: the same batch goes through two paths, and the results must match.",
+    "¿Cómo tener la certeza de que ningún evento se perdió o cambió en el camino entre Kafka y el dashboard? PixGuard AI estudia esta pregunta con pagos sintéticos: el mismo lote pasa por dos caminos y los resultados deben ser iguales."
+  ],
+  "Um gerador cria 100.000 eventos, sempre os mesmos para a mesma configuração. O lote é publicado no Kafka, e a captura congela uma faixa exata de offsets em um arquivo.": [
+    "A generator creates 100,000 events, always the same for the same configuration. The batch is published to Kafka, and the capture freezes an exact range of offsets into a file.",
+    "Un generador crea 100.000 eventos, siempre los mismos para la misma configuración. El lote se publica en Kafka y la captura congela un rango exacto de offsets en un archivo."
+  ],
+  "O Spark processa esse arquivo e também o original, que não passou pelo Kafka. Nos dois casos, a Bronze preserva as linhas recebidas, a Silver mantém eventos válidos e únicos e a Gold agrega contagens e valores. Um painel em Streamlit mostra cada etapa.": [
+    "Spark processes this file as well as the original, which did not go through Kafka. In both cases, Bronze preserves the rows received, Silver keeps valid and unique events, and Gold aggregates counts and amounts. A Streamlit dashboard shows each step.",
+    "Spark procesa ese archivo y también el original, que no pasó por Kafka. En ambos casos, Bronze conserva las filas recibidas, Silver mantiene eventos válidos y únicos y Gold agrega recuentos e importes. Un panel en Streamlit muestra cada etapa."
+  ],
+  "Uma regra avaliada sem ver a resposta": [
+    "A rule evaluated without seeing the answer",
+    "Una regla evaluada sin ver la respuesta"
+  ],
+  "Uma regra didática sinaliza pagamentos a partir de R$ 10.000,00. Ela recebe apenas o identificador e o valor do evento. As previsões são gravadas antes da comparação com a resposta do simulador, para evitar o vazamento do alvo.": [
+    "A teaching rule flags payments of R$ 10,000.00 or more. It receives only the event’s identifier and amount. Predictions are saved before being compared with the simulator’s answer, to avoid target leakage.",
+    "Una regla didáctica señala los pagos a partir de R$ 10.000,00. Recibe solo el identificador y el importe del evento. Las predicciones se guardan antes de compararlas con la respuesta del simulador, para evitar la fuga del objetivo."
+  ],
+  "Os dois caminhos produziram os mesmos 100.000 eventos na Silver, 3.269 grupos na Gold e a mesma soma de valores. Um único comando executa o fluxo inteiro em contêineres e termina com erro se os resultados divergirem.": [
+    "Both paths produced the same 100,000 events in Silver, 3,269 groups in Gold, and the same total amount. A single command runs the entire flow in containers and ends with an error if the results differ.",
+    "Los dos caminos produjeron los mismos 100.000 eventos en Silver, 3.269 grupos en Gold y la misma suma de importes. Un único comando ejecuta todo el flujo en contenedores y termina con error si los resultados difieren."
+  ],
+  "Todos os dados são fictícios. A regra acerta porque o simulador separa as faixas de valor de propósito, o que não mede a capacidade de detectar fraudes reais. Apesar do nome, o projeto não usa modelos de machine learning.": [
+    "All data is fictitious. The rule gets it right because the simulator separates the amount ranges on purpose, which does not measure the ability to detect real fraud. Despite its name, the project does not use machine learning models.",
+    "Todos los datos son ficticios. La regla acierta porque el simulador separa los rangos de importe a propósito, lo que no mide la capacidad de detectar fraudes reales. A pesar del nombre, el proyecto no usa modelos de machine learning."
+  ],
+  "CDC com Kafka e Debezium": [
+    "CDC with Kafka and Debezium",
+    "CDC con Kafka y Debezium"
+  ],
+  "CDC com Kafka e Debezium · Rafael Batista": [
+    "CDC with Kafka and Debezium · Rafael Batista",
+    "CDC con Kafka y Debezium · Rafael Batista"
+  ],
+  "Laboratório que captura as mudanças de um PostgreSQL com Debezium e as distribui, pelo Kafka, para Parquet, Apache Iceberg e outro PostgreSQL.": [
+    "Laboratory that captures changes from a PostgreSQL database with Debezium and distributes them through Kafka to Parquet, Apache Iceberg, and another PostgreSQL database.",
+    "Laboratorio que captura los cambios de un PostgreSQL con Debezium y los distribuye, mediante Kafka, a Parquet, Apache Iceberg y otro PostgreSQL."
+  ],
+  "Copiar tabelas inteiras para acompanhar um banco de dados é lento e perde o que aconteceu entre uma cópia e outra. A captura de mudanças, ou CDC, registra cada inclusão, alteração e exclusão. Este laboratório mostra o caminho completo dessas mudanças até três destinos diferentes.": [
+    "Copying entire tables to keep up with a database is slow and misses what happened between one copy and the next. Change data capture, or CDC, records every insert, update, and delete. This laboratory shows the complete path of these changes to three different destinations.",
+    "Copiar tablas enteras para seguir una base de datos es lento y pierde lo que ocurrió entre una copia y otra. La captura de cambios, o CDC, registra cada inserción, modificación y eliminación. Este laboratorio muestra el camino completo de esos cambios hasta tres destinos diferentes."
+  ],
+  "A origem é uma loja fictícia com clientes, produtos, pedidos, itens e pagamentos. O Debezium lê o conteúdo inicial, continua acompanhando o log do PostgreSQL e publica cada mudança em tópicos do Kafka. A partir daí, três conectores gravam os destinos:": [
+    "The source is a fictitious store with customers, products, orders, items, and payments. Debezium reads the initial content, keeps following the PostgreSQL log, and publishes each change to Kafka topics. From there, three connectors write to the destinations:",
+    "El origen es una tienda ficticia con clientes, productos, pedidos, artículos y pagos. Debezium lee el contenido inicial, sigue el log de PostgreSQL y publica cada cambio en topics de Kafka. A partir de ahí, tres conectores escriben en los destinos:"
+  ],
+  "Parquet no MinIO: histórico de eventos, com um arquivo por tabela e dia.": [
+    "Parquet on MinIO: event history, with one file per table and day.",
+    "Parquet en MinIO: histórico de eventos, con un archivo por tabla y día."
+  ],
+  "Apache Iceberg: histórico em tabelas com partição diária e snapshots.": [
+    "Apache Iceberg: history in tables with daily partitioning and snapshots.",
+    "Apache Iceberg: histórico en tablas con partición diaria y snapshots."
+  ],
+  "PostgreSQL de destino: espelho com o estado atual da origem.": [
+    "Destination PostgreSQL: a mirror with the current state of the source.",
+    "PostgreSQL de destino: espejo con el estado actual del origen."
+  ],
+  "Conectores próprios em Java": [
+    "Custom connectors in Java",
+    "Conectores propios en Java"
+  ],
+  "A gravação nos três destinos é feita por um plugin Java próprio, executado no Kafka Connect. As conexões são descritas em arquivos JSON e ativadas uma a uma com scripts em Python, o que permite observar cada parte separadamente. O Redpanda Console mostra os tópicos e o estado dos conectores.": [
+    "Writing to the three destinations is handled by a custom Java plugin running on Kafka Connect. Connections are described in JSON files and activated one by one with Python scripts, which makes it possible to observe each part separately. Redpanda Console shows the topics and the state of the connectors.",
+    "La escritura en los tres destinos la realiza un plugin propio en Java, ejecutado en Kafka Connect. Las conexiones se describen en archivos JSON y se activan una a una con scripts en Python, lo que permite observar cada parte por separado. Redpanda Console muestra los topics y el estado de los conectores."
+  ],
+  "A carga padrão gera 10.000 pedidos e 41.184 linhas no total. Um script compara os eventos do Kafka com o conteúdo de cada destino, procura duplicidades e confere se o espelho é igual à origem.": [
+    "The default load generates 10,000 orders and 41,184 rows in total. A script compares the Kafka events with the content of each destination, looks for duplicates, and checks that the mirror matches the source.",
+    "La carga predeterminada genera 10.000 pedidos y 41.184 filas en total. Un script compara los eventos de Kafka con el contenido de cada destino, busca duplicados y comprueba que el espejo sea igual al origen."
+  ],
+  "O ambiente é local e feito para estudo. Ele tem dois brokers, mas um único controlador, por isso não oferece alta disponibilidade, e os conectores atendem apenas às cinco tabelas do exemplo.": [
+    "The environment is local and built for study. It has two brokers but a single controller, so it does not provide high availability, and the connectors only support the five tables in the example.",
+    "El entorno es local y está hecho para estudiar. Tiene dos brokers, pero un único controlador, por lo que no ofrece alta disponibilidad, y los conectores solo admiten las cinco tablas del ejemplo."
+  ],
+  "Laboratório que transforma a pesquisa de preços de combustíveis da ANP em indicadores semanais e mensais por município, estado e produto.": [
+    "Laboratory that turns the ANP fuel price survey in Brazil into weekly and monthly indicators by municipality, state, and product.",
+    "Laboratorio que transforma la encuesta de precios de combustibles de la ANP, en Brasil, en indicadores semanales y mensuales por municipio, estado y producto."
+  ],
+  "A ANP publica a pesquisa de preços de combustíveis em arquivos com períodos e formatos diferentes. Uma média isolada também pode enganar quando poucos postos foram visitados. O Fuel Intelligence organiza esses dados e mostra quantas coletas sustentam cada indicador.": [
+    "ANP, Brazil’s fuel regulator, publishes its price survey in files with different periods and formats. An isolated average can also mislead when few stations were visited. Fuel Intelligence organizes this data and shows how many price records support each indicator.",
+    "La ANP, el regulador de combustibles de Brasil, publica su encuesta de precios en archivos con períodos y formatos diferentes. Un promedio aislado también puede engañar cuando se visitaron pocas estaciones. Fuel Intelligence organiza estos datos y muestra cuántos registros respaldan cada indicador."
+  ],
+  "Uma ferramenta de linha de comando encontra os arquivos no catálogo da ANP, guarda os originais com hash SHA-256 e prepara um formato único. O Spark Declarative Pipelines organiza os dados em Bronze, Silver e Gold, com uma quarentena para datas e preços inválidos.": [
+    "A command-line tool finds the files in the ANP catalog, stores the originals with a SHA-256 hash, and prepares a single format. Spark Declarative Pipelines organizes the data into Bronze, Silver, and Gold, with a quarantine for invalid dates and prices.",
+    "Una herramienta de línea de comandos encuentra los archivos en el catálogo de la ANP, guarda los originales con hash SHA-256 y prepara un formato único. Spark Declarative Pipelines organiza los datos en Bronze, Silver y Gold, con una cuarentena para fechas y precios no válidos."
+  ],
+  "Um job em PySpark reaproveita as mesmas consultas SQL e gera o arquivo usado pelo painel em Streamlit.": [
+    "A PySpark job reuses the same SQL queries and generates the file used by the Streamlit dashboard.",
+    "Un job en PySpark reutiliza las mismas consultas SQL y genera el archivo que usa el panel en Streamlit."
+  ],
+  "O que o painel permite explorar": [
+    "What the dashboard lets you explore",
+    "Qué permite explorar el panel"
+  ],
+  "O painel apresenta média, mediana, percentis, mínimo, máximo e variação entre períodos, por semana ou por mês, e compara até seis localidades. Por padrão, só aparecem grupos com pelo menos cinco observações.": [
+    "The dashboard shows average, median, percentiles, minimum, maximum, and change between periods, by week or month, and compares up to six locations. By default, only groups with at least five observations appear.",
+    "El panel presenta media, mediana, percentiles, mínimo, máximo y variación entre períodos, por semana o por mes, y compara hasta seis localidades. Por defecto, solo aparecen grupos con al menos cinco observaciones."
+  ],
+  "Com dados reais do segundo semestre de 2024 e de janeiro de 2025, o pipeline processou 467.891 linhas e gerou 52.005 grupos semanais e 12.357 mensais. A suíte de 34 testes passou, com 83% de cobertura.": [
+    "With real data from the second half of 2024 and January 2025, the pipeline processed 467,891 rows and generated 52,005 weekly and 12,357 monthly groups. The suite of 34 tests passed, with 83% coverage.",
+    "Con datos reales del segundo semestre de 2024 y de enero de 2025, el pipeline procesó 467.891 filas y generó 52.005 grupos semanales y 12.357 mensuales. La suite de 34 pruebas se superó, con un 83 % de cobertura."
+  ],
+  "Os valores descrevem a amostra da pesquisa, e não todos os postos do país. O projeto analisa o histórico e não faz previsão de preços.": [
+    "The values describe the survey sample, not every station in the country. The project analyzes historical data and does not forecast prices.",
+    "Los valores describen la muestra de la encuesta, no todas las estaciones del país. El proyecto analiza el histórico y no pronostica precios."
+  ],
+  "A API, feita em Flask, consulta o Amazon Redshift e entrega os resultados para os dashboards, construídos com HTML, CSS e JavaScript.": [
+    "The API, built with Flask, queries Amazon Redshift and delivers the results to the dashboards, built with HTML, CSS, and JavaScript.",
+    "La API, hecha con Flask, consulta Amazon Redshift y entrega los resultados a los dashboards, construidos con HTML, CSS y JavaScript."
+  ],
+  "Os dados de origem são atualizados apenas duas vezes por dia. Repetir a mesma consulta a cada acesso traria quase sempre o mesmo resultado, por isso o que já foi consultado fica no Redis por 4 horas e o banco é poupado de buscas desnecessárias.": [
+    "The source data is updated only twice a day. Repeating the same query on every visit would almost always return the same result, so what has already been queried stays in Redis for 4 hours and the database is spared unnecessary queries.",
+    "Los datos de origen se actualizan solo dos veces al día. Repetir la misma consulta en cada acceso traería casi siempre el mismo resultado; por eso, lo ya consultado permanece en Redis durante 4 horas y la base de datos se ahorra consultas innecesarias."
+  ],
+  "Também configurei perfis especializados em Python, PostgreSQL, resumo, docstrings e documentação Sphinx, que o Jota ainda não aciona.": [
+    "I have also configured profiles specialized in Python, PostgreSQL, summaries, docstrings, and Sphinx documentation, which Jota does not call yet.",
+    "También configuré perfiles especializados en Python, PostgreSQL, resumen, docstrings y documentación Sphinx, que Jota todavía no activa."
   ]
 };

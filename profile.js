@@ -8,6 +8,45 @@ window.PROFILE = {
   github: 'faelk8', // Somente o usuário, sem https://github.com/
   email: 'rbtista@hotmail.com',
   linkedin: 'https://www.linkedin.com/in/rbtista/', // URL completa do seu perfil
+  // Habilidades técnicas, agrupadas por categoria. Categorias sem nome ou sem ferramentas não aparecem.
+  skills: [
+    {
+      category: 'Linguagens e engenharia',
+      tools: ['Python', 'SQL', 'R', 'Pydantic', 'SQLAlchemy', 'FastAPI', 'Flask'],
+    },
+    {
+      category: 'Processamento de dados',
+      tools: ['Apache Spark', 'Hadoop', 'dbt', 'Pandas', 'Alteryx'],
+    },
+    {
+      category: 'Streaming e mensageria',
+      tools: ['Apache Kafka', 'Debezium', 'KSQL', 'Avro', 'RabbitMQ'],
+    },
+    {
+      category: 'Orquestração e plataforma',
+      tools: ['Apache Airflow', 'Docker', 'Kubernetes', 'GitHub Actions', 'Amazon EC2'],
+    },
+    {
+      category: 'Bancos de dados e armazenamento',
+      tools: ['PostgreSQL', 'MySQL', 'SQL Server', 'ClickHouse', 'Amazon Redshift', 'MongoDB', 'Elasticsearch', 'Redis', 'Amazon S3', 'MinIO', 'Parquet'],
+    },
+    {
+      category: 'Observabilidade',
+      tools: ['Grafana', 'Loki', 'Promtail'],
+    },
+    {
+      category: 'Análise e visualização',
+      tools: ['Dremio', 'Apache Superset', 'Power BI', 'Looker Studio'],
+    },
+    {
+      category: 'Machine learning e IA',
+      tools: ['Scikit-learn', 'PyTorch', 'Keras', 'Ollama', 'pgvector'],
+    },
+    {
+      category: 'Integrações',
+      tools: ['MetaTrader 5 com Python', 'MCP'],
+    },
+  ],
   // Formação e cursos relevantes. Duplique o exemplo e preencha com seus dados reais.
   // category: 'Formação acadêmica', 'Curso' ou 'Certificação'.
   // period: ano, intervalo de anos ou previsão de conclusão; status: 'Concluído' ou 'Em andamento'.
@@ -109,6 +148,34 @@ window.PROFILE = {
         },
       ],
     },
+    {
+      name: 'Cloud: Administração de Ambientes em Nuvem',
+      institution: '4Linux',
+      category: 'Especialização',
+      courses: [
+        'Cloud Services Administrator: AWS, GCP, Azure',
+        'Curso AWS Certified SysOps Administrator',
+        'GCP Cloud Engineer',
+      ],
+    },
+    {
+      name: 'Infraestrutura',
+      institution: '4Linux',
+      category: 'Especialização',
+      courses: [
+        'Terraform na Prática - Especialista em Provisionamento Cloud na GCP',
+        'Terraform na Prática - Especialista em Provisionamento Cloud na AWS',
+      ],
+    },
+    {
+      name: 'Inteligência Artificial',
+      institution: '4Linux',
+      category: 'Especialização',
+      courses: [
+        'LLMs Open Source: Do Zero ao Seu Primeiro Modelo Corporativo',
+        'SLM: IA Local com Qwen - Reduzindo Custos e Protegendo Dados',
+      ],
+    },
   ],
   // Experiências em empresas: não precisam de repositório ou link.
   // Use crases (`) nos textos para escrever vários parágrafos, separados por uma linha vazia.
@@ -116,11 +183,12 @@ window.PROFILE = {
   personalProjects: [
     {
       "slug": "agente-pessoal-ia-local",
-      "name": "Agente pessoal com IA local",
-      "description": "Ambiente de IA local com Ollama, modelos na GPU e agentes especializados para documentação, código e análises, com chat, terminal e um grafo de relações.",
+      "name": "Agente Pessoal Com IA Local - IA Simbólica",
+      "description": "O Jota roda no meu computador e orquestra agentes de memória e pesquisa, com modelos locais e um grafo de conhecimento que cresce com o uso.",
       "page": "projetos/pessoais/agente-pessoal-ia-local.html",
       "tags": [
         "Ollama",
+        "IA simbólica",
         "Modelos de linguagem",
         "Agentes de IA",
         "Grafos",
@@ -188,10 +256,46 @@ window.PROFILE = {
             "TypeScript",
             "Docker Compose"
         ]
-    }
-],
+    },
+    {
+      slug: 'climatewatch',
+      name: 'ClimateWatch',
+      description: 'Laboratório local que coleta dados climáticos históricos e os transforma, com Spark, em indicadores diários e móveis de temperatura e precipitação.',
+      page: 'projetos/laboratorio/climatewatch.html',
+      tags: ['Python', 'Apache Spark', 'Spark Declarative Pipelines', 'SQL', 'Docker Compose', 'Open-Meteo'],
+    },
+    {
+      slug: 'pixguard-ai',
+      name: 'PixGuard AI',
+      description: 'Laboratório de engenharia de dados com pagamentos fictícios, do Kafka ao dashboard, em que cada resultado pode ser reproduzido e conferido.',
+      page: 'projetos/laboratorio/pixguard-ai.html',
+      tags: ['Python', 'Apache Kafka', 'Apache Spark', 'Spark Declarative Pipelines', 'Parquet', 'Streamlit', 'Redpanda Console', 'Docker Compose'],
+    },
+    {
+      slug: 'cdc-kafka-debezium',
+      name: 'CDC com Kafka e Debezium',
+      description: 'Laboratório que captura as mudanças de um PostgreSQL com Debezium e as distribui, pelo Kafka, para Parquet, Apache Iceberg e outro PostgreSQL.',
+      page: 'projetos/laboratorio/cdc-kafka-debezium.html',
+      tags: ['Apache Kafka', 'Debezium', 'Kafka Connect', 'PostgreSQL', 'Apache Iceberg', 'Parquet', 'MinIO', 'Java', 'Python', 'Docker Compose'],
+    },
+    {
+      slug: 'fuel-intelligence',
+      name: 'Fuel Intelligence',
+      description: 'Laboratório que transforma a pesquisa de preços de combustíveis da ANP em indicadores semanais e mensais por município, estado e produto.',
+      page: 'projetos/laboratorio/fuel-intelligence.html',
+      tags: ['Python', 'PySpark', 'Spark Declarative Pipelines', 'SQL', 'Parquet', 'Streamlit', 'Docker'],
+    },
+  ],
 
   professionalProjects: [
+    {
+      page: 'projetos/profissionais/alerta-monitoramento-unico.html',
+      slug: 'alerta-monitoramento-unico',
+      name: 'Alerta de Monitoramento Único',
+      description: 'Sistema que reúne em um único e-mail os alertas que cada usuário escolhe receber, com valores e condições definidos por ele, e apresenta os dados do Amazon Redshift em dashboards.',
+      tags: ['Python', 'Flask', 'Amazon Redshift', 'Redis', 'JavaScript', 'Dashboards', 'Alertas por e-mail'],
+      // Edite o relato diretamente em projetos/profissionais/alerta-monitoramento-unico.html.
+    },
     {
       "page": "projetos/profissionais/modernizacao-pipelines.html",
       "slug": "modernizacao-pipelines",
