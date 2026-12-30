@@ -8,9 +8,9 @@ Na pasta do projeto, execute:
 
 ```sh
 python3 scripts/dev.py
-# ou, sem recarga automática
-python3 -m http.server 8095 --bind 127.0.0.1
 ```
+
+A página recarrega sozinha sempre que um arquivo do site é salvo. Evite `python3 -m http.server`: ele não recarrega a página, e o navegador pode continuar mostrando arquivos antigos do cache.
 
 Abra http://localhost:8095. A porta padrão deste projeto é 8095 para evitar conflitos com outros serviços locais. Se estiver ocupada, `scripts/dev.py` escolhe a próxima disponível e mostra o endereço no terminal.
 
