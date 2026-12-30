@@ -2173,12 +2173,136 @@ window.SITE_TRANSLATIONS = {
     "SLM: Local AI with Qwen - Reducing Costs and Protecting Data",
     "SLM: IA Local con Qwen - Reduciendo Costes y Protegiendo Datos"
   ],
+  "Alerta de Monitoramento Único": [
+    "Unified Monitoring Alert",
+    "Alerta de Monitorización Única"
+  ],
+  "Alerta de Monitoramento Único · Rafael Batista": [
+    "Unified Monitoring Alert · Rafael Batista",
+    "Alerta de Monitorización Única · Rafael Batista"
+  ],
+  "Dashboards": [
+    "Dashboards",
+    "Dashboards"
+  ],
+  "Alertas por e-mail": [
+    "Email alerts",
+    "Alertas por correo"
+  ],
+  "O desafio": [
+    "The challenge",
+    "El desafío"
+  ],
+  "Um único e-mail, só quando é preciso": [
+    "A single email, only when needed",
+    "Un único correo, solo cuando hace falta"
+  ],
+  "Sistema que reúne em um único e-mail os alertas que cada usuário escolhe receber, com valores e condições definidos por ele, e apresenta os dados do Amazon Redshift em dashboards.": [
+    "A system that gathers the alerts each user chooses to receive into a single email, with values and conditions they define, and presents Amazon Redshift data in dashboards.",
+    "Sistema que reúne en un único correo las alertas que cada usuario elige recibir, con valores y condiciones definidos por él, y presenta los datos de Amazon Redshift en dashboards."
+  ],
+  "Mais de 60 alertas chegavam por e-mail todos os dias. Com esse volume, ficava inviável acompanhar cada mensagem e perceber o que realmente precisava de atenção.": [
+    "More than 60 alerts arrived by email every day. At that volume, it was not feasible to follow each message and notice what really needed attention.",
+    "Más de 60 alertas llegaban por correo todos los días. Con ese volumen, era inviable seguir cada mensaje y detectar lo que realmente necesitaba atención."
+  ],
+  "Era preciso inverter a lógica: em vez de todos receberem tudo, cada pessoa deveria escolher o que acompanhar e a partir de qual valor ser avisada.": [
+    "The logic had to be reversed: instead of everyone receiving everything, each person should choose what to follow and the value from which to be notified.",
+    "Había que invertir la lógica: en lugar de que todos recibieran todo, cada persona debía elegir qué seguir y a partir de qué valor recibir el aviso."
+  ],
+  "Desenvolvi o projeto sozinho, de ponta a ponta: a análise dos dados, a API, os dashboards, o motor de alertas, o envio dos e-mails, os logs e todo o controle de acesso.": [
+    "I developed the project on my own, end to end: the data analysis, the API, the dashboards, the alert engine, the email delivery, the logs, and all of the access control.",
+    "Desarrollé el proyecto solo, de principio a fin: el análisis de los datos, la API, los dashboards, el motor de alertas, el envío de los correos, los logs y todo el control de acceso."
+  ],
+  "O que o sistema monitora": [
+    "What the system monitors",
+    "Qué supervisa el sistema"
+  ],
+  "Faturamento": [
+    "Revenue",
+    "Facturación"
+  ],
+  "Estoque": [
+    "Inventory",
+    "Inventario"
+  ],
+  "Padronização e alterações no cadastro de produtos": [
+    "Product standardization and changes to product records",
+    "Estandarización y cambios en el registro de productos"
+  ],
+  "Alterações de valores": [
+    "Changes in values",
+    "Cambios de valores"
+  ],
+  "Alterações de embalagem": [
+    "Packaging changes",
+    "Cambios de envase"
+  ],
+  "A embalagem é um bom exemplo de detalhe que faz diferença. Quando um produto passa de 1 para 5 ou 20 litros, a mudança influencia o estoque, e percebê-la cedo ajuda a evitar erros de interpretação.": [
+    "Packaging is a good example of a detail that matters. When a product goes from 1 to 5 or 20 liters, the change affects inventory, and noticing it early helps prevent misinterpretation.",
+    "El envase es un buen ejemplo de un detalle que marca la diferencia. Cuando un producto pasa de 1 a 5 o 20 litros, el cambio influye en el inventario, y detectarlo pronto ayuda a evitar errores de interpretación."
+  ],
+  "Alertas com as regras de cada usuário": [
+    "Alerts with each user’s own rules",
+    "Alertas con las reglas de cada usuario"
+  ],
+  "Cada usuário escolhe os alertas que deseja receber e define a condição de disparo. Alguns exemplos:": [
+    "Each user chooses the alerts they want to receive and defines the trigger condition. Some examples:",
+    "Cada usuario elige las alertas que desea recibir y define la condición de disparo. Algunos ejemplos:"
+  ],
+  "Queda de faturamento acima de 5%": [
+    "Revenue drop above 5%",
+    "Caída de la facturación superior al 5 %"
+  ],
+  "Alteração de cadastro em mais de 15 produtos": [
+    "Record changes in more than 15 products",
+    "Cambios de registro en más de 15 productos"
+  ],
+  "Qualquer alteração de produto, sem valor mínimo": [
+    "Any product change, with no minimum value",
+    "Cualquier cambio de producto, sin valor mínimo"
+  ],
+  "Também é possível escrever um texto para explicar o alerta e ver uma prévia de como o e-mail vai chegar, para ajustá-lo antes de usar. Depois, o alerta pode ser editado, desativado ou excluído. Quem precisar pode criar mais de uma versão do mesmo alerta, com condições diferentes.": [
+    "Users can also write a text to explain the alert and preview how the email will arrive, so they can adjust it before using it. Later, the alert can be edited, disabled, or deleted. Anyone who needs to can create more than one version of the same alert, with different conditions.",
+    "También es posible escribir un texto para explicar la alerta y ver una vista previa de cómo llegará el correo, para ajustarlo antes de usarla. Después, la alerta puede editarse, desactivarse o eliminarse. Quien lo necesite puede crear más de una versión de la misma alerta, con condiciones diferentes."
+  ],
+  "Quando há alertas, o usuário recebe apenas um e-mail com todos eles reunidos. Quando não há nenhum, nada é enviado. Assim, receber a mensagem já significa que existe algo para verificar.": [
+    "When there are alerts, the user receives just one email with all of them together. When there are none, nothing is sent. Receiving the message therefore already means there is something to check.",
+    "Cuando hay alertas, el usuario recibe un solo correo con todas ellas reunidas. Cuando no hay ninguna, no se envía nada. Así, recibir el mensaje ya significa que hay algo que revisar."
+  ],
+  "API, Redshift e cache com Redis": [
+    "API, Redshift, and caching with Redis",
+    "API, Redshift y caché con Redis"
+  ],
+  "Permissões e registro de ações": [
+    "Permissions and action logs",
+    "Permisos y registro de acciones"
+  ],
+  "O acesso é organizado por setor e por nível de permissão, que definem o que cada pessoa pode ver e fazer. O sistema também registra as ações em log: quem fez o quê e quem liberou cada acesso.": [
+    "Access is organized by department and permission level, which define what each person can see and do. The system also logs actions: who did what and who granted each access.",
+    "El acceso se organiza por departamento y por nivel de permiso, que definen lo que cada persona puede ver y hacer. El sistema también registra las acciones en logs: quién hizo qué y quién concedió cada acceso."
+  ],
   "O resultado": [
     "The result",
     "El resultado"
   ],
+  "Os vários alertas do dia deram lugar a um único e-mail, montado com os valores e as condições que cada usuário definiu. A quantidade de mensagens diminuiu, e o conteúdo ficou mais relevante para quem recebe.": [
+    "The many daily alerts gave way to a single email, built with the values and conditions each user defined. The number of messages went down, and the content became more relevant to the people receiving it.",
+    "Las numerosas alertas del día dieron paso a un único correo, elaborado con los valores y las condiciones que cada usuario definió. La cantidad de mensajes disminuyó y el contenido se volvió más relevante para quien lo recibe."
+  ],
+  "Controle de acesso": [
+    "Access control",
+    "Control de acceso"
+  ],
   "Curso AWS Certified SysOps Administrator": [
     "AWS Certified SysOps Administrator course",
     "Curso AWS Certified SysOps Administrator"
+  ],
+  "A API, feita em Flask, consulta o Amazon Redshift e entrega os resultados para os dashboards, construídos com HTML, CSS e JavaScript.": [
+    "The API, built with Flask, queries Amazon Redshift and delivers the results to the dashboards, built with HTML, CSS, and JavaScript.",
+    "La API, hecha con Flask, consulta Amazon Redshift y entrega los resultados a los dashboards, construidos con HTML, CSS y JavaScript."
+  ],
+  "Os dados de origem são atualizados apenas duas vezes por dia. Repetir a mesma consulta a cada acesso traria quase sempre o mesmo resultado, por isso o que já foi consultado fica no Redis por 4 horas e o banco é poupado de buscas desnecessárias.": [
+    "The source data is updated only twice a day. Repeating the same query on every visit would almost always return the same result, so what has already been queried stays in Redis for 4 hours and the database is spared unnecessary queries.",
+    "Los datos de origen se actualizan solo dos veces al día. Repetir la misma consulta en cada acceso traería casi siempre el mismo resultado; por eso, lo ya consultado permanece en Redis durante 4 horas y la base de datos se ahorra consultas innecesarias."
   ]
 };

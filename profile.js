@@ -261,6 +261,14 @@ window.PROFILE = {
 
   professionalProjects: [
     {
+      page: 'projetos/profissionais/alerta-monitoramento-unico.html',
+      slug: 'alerta-monitoramento-unico',
+      name: 'Alerta de Monitoramento Único',
+      description: 'Sistema que reúne em um único e-mail os alertas que cada usuário escolhe receber, com valores e condições definidos por ele, e apresenta os dados do Amazon Redshift em dashboards.',
+      tags: ['Python', 'Flask', 'Amazon Redshift', 'Redis', 'JavaScript', 'Dashboards', 'Alertas por e-mail'],
+      // Edite o relato diretamente em projetos/profissionais/alerta-monitoramento-unico.html.
+    },
+    {
       "page": "projetos/profissionais/modernizacao-pipelines.html",
       "slug": "modernizacao-pipelines",
       "name": "Modernização de pipelines de dados",
