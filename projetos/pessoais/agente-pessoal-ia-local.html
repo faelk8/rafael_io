@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#10141c" />
   <meta name="description"
     content="Meu ambiente pessoal de IA local, com Ollama, modelos executados na GPU e agentes especializados para apoiar meus projetos e tarefas do dia a dia." />
-  <title>Agente pessoal com IA local · Rafael Batista</title>
+  <title>Agente Pessoal Com IA Local - IA Simbólica · Rafael Batista</title>
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="../../styles.css" />
   <script src="../../locales/messages.js" defer></script>
@@ -45,18 +45,18 @@
       pessoais</a>
     <article aria-labelledby="project-title">
       <p class="eyebrow">PROJETO PESSOAL</p>
-      <h1 id="project-title">Agente pessoal com IA local</h1>
-      <p class="project-page-intro">Plataforma experimental de agentes de IA executados localmente, com orquestração própria, memória persistente e semântica, ferramentas controladas por perfil e integração com projetos reais.</p>
+      <h1 id="project-title">Agente Pessoal Com IA Local - IA Simbólica</h1>
+      <p class="project-page-intro">O Jota é um agente pessoal que roda no meu computador. Ele combina modelos de linguagem locais com IA simbólica: um grafo de conhecimento e regras explícitas que guardam, relacionam e conferem o que o modelo aprende sobre cada assunto.</p>
       <div class="tags" aria-label="Tecnologias e técnicas utilizadas">
         <span class="tag">Ollama</span>
+        <span class="tag">Qwen3</span>
         <span class="tag">Qwen2.5-Coder</span>
         <span class="tag">Python</span>
         <span class="tag">PostgreSQL</span>
         <span class="tag">pgvector</span>
         <span class="tag">Neo4j</span>
+        <span class="tag">IA simbólica</span>
         <span class="tag">Embeddings</span>
-        <span class="tag">RAG</span>
-        <span class="tag">MCP</span>
         <span class="tag">NiceGUI</span>
         <span class="tag">Clean Architecture</span>
         <span class="tag">Agent Harness</span>
@@ -80,66 +80,35 @@
       </section>
 
       <section class="project-story-section">
-        <h2>De assistente local para uma plataforma de agentes</h2>
-        <p>
-          O projeto começou a partir do interesse em executar modelos de linguagem localmente e evoluiu para
-          uma arquitetura com múltiplos agentes especializados. Hoje existem nove perfis configurados em TOML,
-          cada um com prompt, responsabilidades e limites próprios.
-        </p>
-        <p>
-          Três deles atuam como orquestradores: <strong>jota</strong>, voltado ao trabalho geral com código e
-          ferramentas; <strong>linkedin_vagas</strong>, para consulta de vagas e acompanhamento de
-          candidaturas; e <strong>investimentos</strong>, para análise de carteira, histórico e documentos.
-        </p>
-        <p>
-          Outros seis agentes são especializados em tarefas específicas: resumo, produção de conteúdo para
-          LinkedIn, geração de docstrings, documentação Sphinx, programação Python e PostgreSQL.
-        </p>
+        <h2>Jota, o agente principal</h2>
+        <p>O projeto começou com a vontade de executar modelos de linguagem localmente e virou uma plataforma com vários agentes. O Jota é o agente principal: conversa comigo, entende o pedido, consulta a memória, usa as ferramentas e orquestra o restante dos agentes.</p>
+        <p>Os outros agentes trabalham como subagentes, cada um com uma responsabilidade pequena e bem definida:</p>
+        <ul>
+          <li>Memória: a subconsciência extrai o conhecimento das conversas, o conexão cerebral encontra relações entre os assuntos e o intérprete separa os fatos que respondem à pergunta.</li>
+          <li>Pesquisa: o pesquisador busca em fontes públicas o que falta na memória e o curador da biblioteca indica livros quando o Jota não sabe responder.</li>
+          <li>Programação: um agente para Python e outro para PostgreSQL.</li>
+          <li>Texto e documentação: resumo de conversas, docstrings e documentação Sphinx.</li>
+        </ul>
+        <p>Há ainda o maker, um perfil separado para modelar peças 3D no FreeCAD e simular mecanismos no MuJoCo.</p>
       </section>
 
       <section class="project-story-section">
-        <h2>Um modelo local, vários comportamentos</h2>
-        <p>
-          Os nove perfis utilizam atualmente o modelo <strong>qwen2.5-coder:7b-instruct-q4_K_M</strong>,
-          executado localmente pelo Ollama, com temperatura 0.2 e contexto de 8192 tokens.
-        </p>
-        <p>
-          Em vez de depender de um modelo diferente para cada tarefa, o comportamento é definido principalmente
-          por configuração: prompt, ferramentas permitidas, quantidade máxima de passos e contrato de saída.
-          Isso permite experimentar especialização de agentes mantendo uma base de inferência comum.
-        </p>
+        <h2>Modelos locais, vários comportamentos</h2>
+        <p>Dois modelos dividem o trabalho, ambos executados pelo Ollama. O qwen3:8b atende o Jota, o maker e os agentes de memória e pesquisa. O qwen2.5-coder:7b fica com programação, resumo e documentação.</p>
+        <p>O comportamento de cada agente é definido por configuração: prompt, temperatura, ferramentas permitidas, quantidade máxima de passos e formato de saída. Isso permite especializar agentes sem precisar de um modelo diferente para cada tarefa.</p>
       </section>
 
       <section class="project-story-section">
         <h2>Arquitetura de orquestração própria</h2>
-        <p>
-          O fluxo principal começa com um perfil escolhido por configuração. Antes de responder, o sistema
-          combina memória recente, conhecimento recuperado e regras do agente. Em seguida, um serviço decisor
-          determina se a solicitação deve ser respondida diretamente ou encaminhada para uma ferramenta.
-        </p>
-        <p>
-          O roteamento de ações é híbrido: regras determinísticas tratam casos explícitos e, nos demais casos,
-          o próprio LLM retorna uma decisão estruturada em JSON. Se uma ferramenta for chamada, seu resultado
-          volta para o contexto antes da geração da resposta final.
-        </p>
-        <p>
-          A arquitetura utiliza componentes próprios como <code>AgentConfig</code>, <code>BaseTool</code>,
-          <code>ToolManager</code> e <code>DecisorService</code>, mantendo separadas as regras de negócio,
-          configurações dos agentes e implementações concretas.
-        </p>
+        <p>Cada mensagem passa por um fluxo que eu mesmo desenhei. Primeiro, o Jota verifica se o grafo já tem uma resposta conferida. Quando tem, ela é montada direto dos dados, sem chamar o modelo.</p>
+        <p>Quando não tem, o Jota reúne o histórico da conversa e o que a memória encontrou sobre o assunto. O intérprete separa os fatos úteis, e o código confere se cada um está mesmo na fonte indicada. O resultado é um roteiro com o que foi perguntado, os fatos e o que ainda falta.</p>
+        <p>Depois, um decisor escolhe entre responder e usar uma ferramenta. Regras fixas vêm primeiro e o modelo só decide os casos que elas não cobrem, sempre em um formato estruturado. A conversa é salva e, em segundo plano, a subconsciência extrai dela novos conhecimentos para o grafo.</p>
       </section>
 
       <section class="project-story-section">
         <h2>Harness: ferramentas e limites por agente</h2>
-        <p>
-          Cada perfil possui um harness definido em TOML. Ele determina quais ferramentas o agente está
-          autorizado a utilizar e quantos passos de execução pode realizar.
-        </p>
-        <p>
-          Os três agentes orquestradores podem utilizar ferramentas e executar até oito passos dentro do ciclo
-          de decisão. Os agentes especializados de texto e programação não recebem ferramentas próprias:
-          sua responsabilidade é limitada à transformação ou análise do conteúdo fornecido.
-        </p>
+        <p>Cada perfil possui um harness definido em TOML, que determina quais ferramentas o agente pode utilizar e quantos passos pode executar.</p>
+        <p>O Jota encadeia até oito operações por mensagem e o maker, até doze. Os demais agentes não recebem ferramentas: apenas analisam ou transformam o conteúdo que lhes é entregue.</p>
       </section>
 
       <section class="project-story-section">
@@ -158,8 +127,7 @@
       <section class="project-story-section">
         <h2>Contexto curto sem perder o histórico</h2>
         <p>
-          Durante uma conversa, o modelo recebe uma janela das últimas cinco mensagens individuais, combinada
-          com um resumo acumulado do histórico anterior.
+          Durante uma conversa, o modelo recebe uma janela com as últimas mensagens, dez por padrão, combinada com um resumo acumulado do histórico anterior.
         </p>
         <p>
           Quando mensagens deixam a janela ativa, o próprio LLM atualiza o resumo, preservando fatos, decisões,
@@ -169,77 +137,28 @@
       </section>
 
       <section class="project-story-section">
-        <h2>Memória semântica com embeddings e Neo4j</h2>
-        <p>
-          Para encontrar assuntos relacionados sem depender apenas de busca textual, o projeto combina
-          embeddings locais com estruturas vetoriais e um grafo no Neo4j.
-        </p>
-        <p>
-          A similaridade é calculada por cosseno entre embeddings. O grafo trabalha com entidades como chats,
-          mensagens, resumos, projetos, artefatos e conhecimentos, permitindo representar relações entre
-          assuntos e contextos diferentes.
-        </p>
-      </section>
-
-      <section class="project-story-section">
-        <h2>RAG e conhecimento de projeto</h2>
-        <p>
-          O sistema possui uma camada de recuperação de conhecimento. Soluções registradas podem ser pesquisadas
-          com embeddings armazenados via pgvector, combinando similaridade semântica, termos e filtros por
-          projeto ou escopo.
-        </p>
-        <p>
-          Até cinco resultados relevantes podem ser incorporados ao contexto antes da resposta. A indexação
-          dos projetos é incremental, utiliza arquivos conhecidos pelo Git, ignora arquivos sensíveis e divide
-          código Python por funções e classes.
-        </p>
-        <p>
-          Essa camada ainda não é um RAG completo sobre todo o código indexado, e essa limitação é tratada
-          explicitamente no projeto.
-        </p>
+        <h2>Relações que viram memória, sem retreinar o modelo</h2>
+        <p>Um modelo de linguagem sabe apenas o que viu no treinamento. Em vez de treiná-lo de novo a cada assunto, eu guardo o conhecimento fora dele, em um grafo no Neo4j. Conversas, notícias e livros viram temas, pessoas, instituições e conceitos ligados entre si.</p>
+        <p>Com o tempo, cada informação nova pode se conectar ao que já existia. Uma notícia de hoje pode se ligar a um conceito de um livro ou a um tema de outra conversa, e a memória cresce em quantidade e em relações. O modelo continua o mesmo: o que muda é o contexto que ele recebe na hora de responder.</p>
+        <p>Essa é a parte simbólica do projeto. As relações têm tipo e regras explícitas, posso consultá-las e corrigi-las, e cada conhecimento extraído das conversas tem um estado: hipótese, pesquisado, verificado ou rejeitado. O que o modelo extrai entra como hipótese e só passa a valer como verdade com uma fonte. Na dúvida, o agente não cria a ligação.</p>
       </section>
 
       <section class="project-story-section">
         <h2>Ferramentas próprias e segurança</h2>
-        <p>
-          Os agentes orquestradores podem executar ações além de gerar texto. Existem ferramentas próprias em
-          Python para arquivos, terminal, análise de código e integrações externas.
-        </p>
-        <p>
-          O acesso a arquivos é restringido à raiz configurada e arquivos de credenciais são bloqueados.
-          A execução no terminal utiliza <code>shell=False</code>, timeout, limite de saída e bloqueios para
-          determinados comandos administrativos.
-        </p>
-        <p>
-          O projeto não trata essa execução como uma sandbox completa: os processos ainda herdam as permissões
-          do processo principal, e essa limitação faz parte da arquitetura conhecida.
-        </p>
-      </section>
-
-      <section class="project-story-section">
-        <h2>Integrações MCP</h2>
-        <p>
-          O projeto possui clientes MCP para integração com serviços externos como Notion e GitHub. As
-          ferramentas são descobertas pelo servidor e chamadas pelo agente quando habilitadas pelo perfil.
-        </p>
-        <p>
-          Operações de escrita no GitHub exigem confirmação explícita, mantendo uma barreira adicional para
-          ações que podem modificar recursos externos.
-        </p>
+        <p>O Jota trabalha com arquivos, terminal, GitHub e uma biblioteca que funciona offline. Como ele lê conteúdo de fora e consegue alterar coisas, a proteção principal está no código, e não no prompt.</p>
+        <ul>
+          <li>Cada ação é classificada como livre, sujeita a confirmação ou proibida. Alterar arquivos ou publicar algo fora do computador exige um código de uso único, informado por mim.</li>
+          <li>Os comandos do terminal rodam isolados com bubblewrap: sem rede, com o projeto somente para leitura e com limites de tempo, memória e saída.</li>
+          <li>O acesso a arquivos fica restrito à pasta de trabalho, e as credenciais são bloqueadas e mascaradas nas respostas e nos logs.</li>
+          <li>Textos vindos de sites e documentos são tratados como dados, nunca como ordens.</li>
+        </ul>
+        <p>Nenhuma dessas medidas elimina por completo o risco de injeção de prompt, e essa limitação está registrada no projeto.</p>
       </section>
 
       <section class="project-story-section">
         <h2>Clean Architecture e decisões registradas</h2>
-        <p>
-          Com o crescimento das integrações, adotei Clean Architecture e injeção de dependências para evitar
-          que regras de negócio ficassem acopladas diretamente a PostgreSQL, Neo4j, Ollama ou outras
-          implementações.
-        </p>
-        <p>
-          As principais escolhas foram formalizadas em seis ADRs: persistência do chat com PostgreSQL,
-          memória semântica com Neo4j, inferência local com Ollama, Clean Architecture, sistema extensível de
-          ferramentas e interface web com NiceGUI.
-        </p>
+        <p>O código segue a Clean Architecture: as regras ficam no centro e a tecnologia, na borda. PostgreSQL, Neo4j, Ollama e as interfaces podem mudar sem que eu precise reescrever as regras do agente. Os perfis em TOML completam essa separação, porque o comportamento de cada agente fica fora do código.</p>
+        <p>O projeto já soma 26 ADRs, entre decisões aceitas e propostas. Eles contam como a ideia evoluiu: da escolha dos bancos e da inferência local à base de conhecimento com fonte verificada, às políticas de segurança, à biblioteca offline e ao intérprete entre a memória e o Jota.</p>
       </section>
 
       <section class="project-story-section">
@@ -293,6 +212,13 @@
           atividades reais de desenvolvimento mantendo controle sobre os dados, as ferramentas disponíveis
           e as decisões tomadas pelo sistema.
         </p>
+      </section>
+      <section class="project-story-section">
+        <h2>Modelos locais e pagos, cada um no seu papel</h2>
+        <p>Grandes empresas também estão testando uma abordagem mista: modelos abertos, que podem rodar em infraestrutura própria, para as tarefas do dia a dia, e modelos pagos mais avançados para as tarefas complexas. Segundo uma reportagem do Financial Times de setembro de 2026, Tinder, PNC, CH Robinson e Siemens falaram recentemente sobre o uso de modelos abertos.</p>
+        <p>O principal motivo é o custo. Resumir um texto, classificar uma mensagem ou responder a uma dúvida simples nem sempre exige o modelo mais caro. Deixar esse volume com modelos menores ajuda a diminuir as despesas e reserva o investimento para os problemas que realmente precisam de mais capacidade. A conta também inclui hospedar, proteger e manter o modelo.</p>
+        <p>O Jota me permite estudar o lado local dessa combinação na prática: o que um modelo de 8 bilhões de parâmetros resolve bem com boa memória e regras claras, e em que momento vale a pena recorrer a um modelo maior.</p>
+        <p><a class="architecture-download" href="https://rits.shanghai.nyu.edu/ai/us-companies-turn-to-open-models-as-ai-bills-climb/">Fonte: NYU Shanghai, com dados do Financial Times ↗</a></p>
       </section>
     </article>
   </main>

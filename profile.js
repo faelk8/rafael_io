@@ -155,11 +155,12 @@ window.PROFILE = {
   personalProjects: [
     {
       "slug": "agente-pessoal-ia-local",
-      "name": "Agente pessoal com IA local",
-      "description": "Ambiente de IA local com Ollama, modelos na GPU e agentes especializados para documentação, código e análises, com chat, terminal e um grafo de relações.",
+      "name": "Agente Pessoal Com IA Local - IA Simbólica",
+      "description": "O Jota roda no meu computador e orquestra agentes de memória, pesquisa, programação e documentação, com modelos locais e um grafo de conhecimento que cresce com o uso.",
       "page": "projetos/pessoais/agente-pessoal-ia-local.html",
       "tags": [
         "Ollama",
+        "IA simbólica",
         "Modelos de linguagem",
         "Agentes de IA",
         "Grafos",
