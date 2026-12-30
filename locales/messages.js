@@ -2468,5 +2468,173 @@ window.SITE_TRANSLATIONS = {
   "Também configurei perfis especializados em Python, PostgreSQL, resumo, docstrings e documentação Sphinx, que o Jota ainda não aciona.": [
     "I have also configured profiles specialized in Python, PostgreSQL, summaries, docstrings, and Sphinx documentation, which Jota does not call yet.",
     "También configuré perfiles especializados en Python, PostgreSQL, resumen, docstrings y documentación Sphinx, que Jota todavía no activa."
+  ],
+  "Memória Técnica": [
+    "Technical Memory",
+    "Memoria Técnica"
+  ],
+  "Um sistema de estudos que construí para mim. Ele reúne flashcards, repetição espaçada, mapas mentais, trilhas e lições de inglês em um só lugar, e usa o meu histórico de respostas para mostrar onde preciso estudar mais.": [
+    "A study system I built for myself. It brings flashcards, spaced repetition, mind maps, learning paths, and English lessons together in one place, and uses my answer history to show where I need to study more.",
+    "Un sistema de estudio que construí para mí. Reúne flashcards, repetición espaciada, mapas mentales, rutas de aprendizaje y lecciones de inglés en un solo lugar, y usa mi historial de respuestas para mostrar dónde necesito estudiar más."
+  ],
+  "O sistema que criei para estudar: flashcards com repetição espaçada, mapas mentais, trilhas e lições de inglês, com um histórico que mostra o que ainda preciso revisar.": [
+    "The system I created to study: flashcards with spaced repetition, mind maps, learning paths, and English lessons, with a history that shows what I still need to review.",
+    "El sistema que creé para estudiar: flashcards con repetición espaciada, mapas mentales, rutas y lecciones de inglés, con un historial que muestra lo que todavía necesito repasar."
+  ],
+  "Repetição espaçada": [
+    "Spaced repetition",
+    "Repetición espaciada"
+  ],
+  "Mapas mentais": [
+    "Mind maps",
+    "Mapas mentales"
+  ],
+  "Por que criei este projeto": [
+    "Why I created this project",
+    "Por qué creé este proyecto"
+  ],
+  "Trabalho com muitas tecnologias ao mesmo tempo, e cada uma tem detalhes que se perdem quando passo algumas semanas sem usar. Ler de novo o mesmo capítulo dá a sensação de que sei o assunto, mas o teste de verdade é outro: conseguir explicar com as minhas palavras, sem olhar a resposta.": [
+    "I work with many technologies at once, and each has details that fade when I go a few weeks without using them. Rereading the same chapter gives me the feeling that I know the subject, but the real test is a different one: being able to explain it in my own words without looking at the answer.",
+    "Trabajo con muchas tecnologías a la vez, y cada una tiene detalles que se pierden cuando paso unas semanas sin usarlas. Releer el mismo capítulo da la sensación de que domino el tema, pero la prueba real es otra: poder explicarlo con mis palabras, sin mirar la respuesta."
+  ],
+  "O Memória Técnica nasceu dessa necessidade. Ele me faz uma pergunta, espera eu tentar responder e só então mostra a explicação. O que eu lembro volta cada vez mais tarde. O que eu esqueço volta no dia seguinte.": [
+    "Technical Memory was born from that need. It asks me a question, waits for me to try to answer, and only then shows the explanation. What I remember comes back later and later. What I forget comes back the next day.",
+    "Memoria Técnica nació de esa necesidad. Me hace una pregunta, espera a que intente responder y solo entonces muestra la explicación. Lo que recuerdo vuelve cada vez más tarde. Lo que olvido vuelve al día siguiente."
+  ],
+  "É um dos projetos de que mais gosto, porque ajuda diretamente nos meus estudos. Também junta duas coisas que faço o tempo todo: aprender e construir sistemas de dados.": [
+    "It is one of my favorite projects because it directly helps me study. It also combines two things I do all the time: learning and building data systems.",
+    "Es uno de los proyectos que más me gustan, porque ayuda directamente en mis estudios. También une dos cosas que hago todo el tiempo: aprender y construir sistemas de datos."
+  ],
+  "O que tem dentro": [
+    "What is inside",
+    "Qué contiene"
+  ],
+  "Em dezembro de 2026, a biblioteca tinha 3.914 cartões aprovados. Cerca de 1.750 são técnicos, divididos em 21 assuntos, e os outros são de inglês.": [
+    "In December 2026, the library had 3,914 approved cards. About 1,750 are technical, spread across 21 subjects, and the others are for English.",
+    "En diciembre de 2026, la biblioteca tenía 3.914 tarjetas aprobadas. Unas 1.750 son técnicas, repartidas en 21 temas, y las demás son de inglés."
+  ],
+  "Engenharia de dados: Spark, dbt, Databricks, Elastic Stack, PostgreSQL e modelagem.": [
+    "Data engineering: Spark, dbt, Databricks, Elastic Stack, PostgreSQL, and modeling.",
+    "Ingeniería de datos: Spark, dbt, Databricks, Elastic Stack, PostgreSQL y modelado."
+  ],
+  "Infraestrutura e desenvolvimento: Docker, Kubernetes, Python, Flask, Git e CI/CD.": [
+    "Infrastructure and development: Docker, Kubernetes, Python, Flask, Git, and CI/CD.",
+    "Infraestructura y desarrollo: Docker, Kubernetes, Python, Flask, Git y CI/CD."
+  ],
+  "Ciência de dados: estatística, normalização, seleção de variáveis e machine learning.": [
+    "Data science: statistics, normalization, feature selection, and machine learning.",
+    "Ciencia de datos: estadística, normalización, selección de variables y machine learning."
+  ],
+  "Um cartão pode ir além de pergunta e resposta. Ele pode trazer uma explicação mais longa, um exemplo, um erro comum com a correção e as fontes. Há também cartões de verdadeiro ou falso e desafios com trechos de código para interpretar.": [
+    "A card can go beyond a question and an answer. It can include a longer explanation, an example, a common mistake with its correction, and the sources. There are also true-or-false cards and challenges with code snippets to interpret.",
+    "Una tarjeta puede ir más allá de la pregunta y la respuesta. Puede incluir una explicación más larga, un ejemplo, un error común con su corrección y las fuentes. También hay tarjetas de verdadero o falso y desafíos con fragmentos de código para interpretar."
+  ],
+  "Como é uma sessão de estudo": [
+    "What a study session looks like",
+    "Cómo es una sesión de estudio"
+  ],
+  "Escolho um assunto, ou todos, e uma rodada de 5 a 50 cartões. Posso estudar o que venceu no dia, priorizar cartões novos, revisar meus gargalos ou resolver desafios.": [
+    "I choose one subject, or all of them, and a round of 5 to 50 cards. I can study what is due that day, prioritize new cards, review my weak spots, or solve challenges.",
+    "Elijo un tema, o todos, y una ronda de 5 a 50 tarjetas. Puedo estudiar lo que vence ese día, priorizar tarjetas nuevas, repasar mis puntos débiles o resolver desafíos."
+  ],
+  "Se eu quiser, escrevo a minha resposta antes de revelar a oficial. Quando o texto fica curto demais, a tela avisa e pergunta se quero completar. Depois comparo as duas e marco se lembrei ou não.": [
+    "If I want, I write my answer before revealing the official one. When the text is too short, the screen warns me and asks whether I want to complete it. Then I compare the two and mark whether I remembered or not.",
+    "Si quiero, escribo mi respuesta antes de revelar la oficial. Cuando el texto es demasiado corto, la pantalla me avisa y pregunta si quiero completarlo. Después comparo las dos y marco si lo recordé o no."
+  ],
+  "Ao terminar, um resumo mostra quanto lembrei, o desempenho por assunto, as perguntas que errei e até três tópicos em que devo focar. De cada tópico, um botão já abre a revisão.": [
+    "At the end, a summary shows how much I remembered, my performance by subject, the questions I got wrong, and up to three topics to focus on. From each topic, a button takes me straight to the review.",
+    "Al terminar, un resumen muestra cuánto recordé, el rendimiento por tema, las preguntas que fallé y hasta tres temas en los que debo enfocarme. Desde cada uno, un botón abre directamente el repaso."
+  ],
+  "Repetição espaçada feita sob medida": [
+    "Custom-made spaced repetition",
+    "Repetición espaciada a medida"
+  ],
+  "O agendamento é um algoritmo próprio e simples. Quando lembro, o intervalo até a próxima revisão é multiplicado por 1,8. Acertando sempre, o mesmo cartão volta depois de 1, 2, 4, 7, 13 e 23 dias, até o limite de 180. Quando esqueço, ele volta para 1 dia.": [
+    "Scheduling uses a simple algorithm of my own. When I remember, the interval until the next review is multiplied by 1.8. If I always get it right, the same card returns after 1, 2, 4, 7, 13, and 23 days, up to a limit of 180. When I forget, it goes back to 1 day.",
+    "La programación usa un algoritmo propio y sencillo. Cuando recuerdo, el intervalo hasta el próximo repaso se multiplica por 1,8. Si acierto siempre, la misma tarjeta vuelve después de 1, 2, 4, 7, 13 y 23 días, hasta un límite de 180. Cuando olvido, vuelve a 1 día."
+  ],
+  "A escolha do próximo cartão é um sorteio com pesos. Têm mais chance de aparecer os cartões que erro com frequência, os atrasados, os que falhei várias vezes seguidas e os que nunca vi. O cálculo da taxa de erro é suavizado, para que um único tropeço não domine o estudo.": [
+    "The next card is picked by a weighted draw. Cards I often get wrong, overdue cards, cards I have failed several times in a row, and cards I have never seen are more likely to appear. The error rate is smoothed so that a single slip does not dominate my studies.",
+    "La siguiente tarjeta se elige mediante un sorteo con pesos. Tienen más probabilidad de aparecer las que fallo con frecuencia, las atrasadas, las que fallé varias veces seguidas y las que nunca vi. La tasa de error se suaviza para que un solo tropiezo no domine el estudio."
+  ],
+  "Eu poderia ter usado o SM-2, um algoritmo conhecido de repetição espaçada. Mas ele pede uma nota graduada para cada resposta, e eu queria decidir só entre lembro e não lembro. Preferi um modelo que consigo explicar em poucas linhas e ajustar quando for preciso.": [
+    "I could have used SM-2, a well-known spaced repetition algorithm. But it requires a graded score for each answer, and I wanted to decide only between remembering and not remembering. I preferred a model I can explain in a few lines and adjust when needed.",
+    "Podría haber usado SM-2, un algoritmo conocido de repetición espaciada. Pero exige una nota graduada para cada respuesta, y yo quería decidir solo entre recuerdo y no recuerdo. Preferí un modelo que puedo explicar en pocas líneas y ajustar cuando haga falta."
+  ],
+  "Mapas mentais e trilhas": [
+    "Mind maps and learning paths",
+    "Mapas mentales y rutas de aprendizaje"
+  ],
+  "Decorar respostas soltas não basta: preciso entender como os assuntos se ligam. Por isso o projeto tem 62 mapas mentais em 15 assuntos, com quase 400 conceitos. Alguns dão a visão geral, outros aprofundam um tema e outros mostram relações entre áreas diferentes.": [
+    "Memorizing isolated answers is not enough: I need to understand how subjects connect. That is why the project has 62 mind maps across 15 subjects, with nearly 400 concepts. Some give an overview, others go deeper into a topic, and others show relationships between different areas.",
+    "Memorizar respuestas sueltas no basta: necesito entender cómo se conectan los temas. Por eso el proyecto tiene 62 mapas mentales en 15 temas, con casi 400 conceptos. Algunos dan una visión general, otros profundizan en un tema y otros muestran relaciones entre áreas distintas."
+  ],
+  "As dez trilhas organizam os conceitos em etapas, cada uma com um objetivo. A partir de um conceito, chego aos pré-requisitos, aos assuntos relacionados e aos cartões para praticar. A trilha mostra o que já estudei, sem prometer que isso significa domínio.": [
+    "The ten learning paths organize concepts into stages, each with a goal. From a concept, I can reach its prerequisites, related subjects, and cards to practice. The path shows what I have already studied, without promising that this means mastery.",
+    "Las diez rutas organizan los conceptos en etapas, cada una con un objetivo. Desde un concepto llego a los prerrequisitos, a los temas relacionados y a las tarjetas para practicar. La ruta muestra lo que ya estudié, sin prometer que eso signifique dominio."
+  ],
+  "Espaço para o inglês": [
+    "Room for English",
+    "Espacio para el inglés"
+  ],
+  "O inglês ganhou uma área própria, com 57 lições em 10 temas, dos primeiros passos aos tempos verbais, condicionais e vocabulário. A explicação vem em inglês, com avisos em português, e os exercícios são corrigidos na hora. As opções mudam de lugar a cada tentativa, para eu não decorar a posição da resposta.": [
+    "English has its own area, with 57 lessons in 10 themes, from first steps to verb tenses, conditionals, and vocabulary. Explanations are in English, with notes in Portuguese, and exercises are corrected instantly. The options change places on every attempt, so I do not memorize the position of the answer.",
+    "El inglés tiene su propia área, con 57 lecciones en 10 temas, desde los primeros pasos hasta los tiempos verbales, los condicionales y el vocabulario. La explicación está en inglés, con avisos en portugués, y los ejercicios se corrigen al instante. Las opciones cambian de lugar en cada intento, para que no memorice la posición de la respuesta."
+  ],
+  "A maior parte dos exercícios vem do AgendaWeb, com o link para a página original em cada um. O uso é só pessoal, e por isso o repositório continua privado. Para as questões que dependiam de uma figura, o projeto gera as próprias ilustrações em SVG.": [
+    "Most of the exercises come from AgendaWeb, each with a link to the original page. They are for personal use only, which is why the repository remains private. For questions that depended on a picture, the project generates its own SVG illustrations.",
+    "La mayor parte de los ejercicios proviene de AgendaWeb, cada uno con el enlace a la página original. El uso es solo personal, y por eso el repositorio sigue siendo privado. Para las preguntas que dependían de una imagen, el proyecto genera sus propias ilustraciones en SVG."
+  ],
+  "Cuidar das perguntas também é estudar": [
+    "Taking care of the questions is studying too",
+    "Cuidar las preguntas también es estudiar"
+  ],
+  "Uma pergunta ruim atrapalha mais do que ajuda. Encontrei cartões que falavam de um recurso sem dizer de qual banco de dados, e a resposta mudava conforme a ferramenta. Defini então um critério: a pergunta precisa fazer sentido sozinha, ter uma só interpretação e citar a ferramenta ou a versão quando isso muda a resposta.": [
+    "A bad question does more harm than good. I found cards that mentioned a feature without saying which database it belonged to, and the answer changed depending on the tool. So I set a standard: the question must make sense on its own, have a single interpretation, and name the tool or version when that changes the answer.",
+    "Una mala pregunta estorba más de lo que ayuda. Encontré tarjetas que hablaban de una función sin decir de qué base de datos, y la respuesta cambiaba según la herramienta. Entonces definí un criterio: la pregunta debe tener sentido por sí sola, tener una sola interpretación y citar la herramienta o la versión cuando eso cambia la respuesta."
+  ],
+  "A revisão foi feita em 41 lotes, que passaram por cerca de 1.800 cartões e propuseram um novo texto para quase 500 perguntas. Cada lote pode ser simulado antes da gravação, e o texto anterior fica guardado. O histórico de estudo do cartão não se perde quando a pergunta melhora.": [
+    "The review was done in 41 batches, which covered about 1,800 cards and proposed new wording for nearly 500 questions. Each batch can be simulated before it is saved, and the previous text is kept. A card's study history is not lost when its question improves.",
+    "La revisión se hizo en 41 lotes, que abarcaron unas 1.800 tarjetas y propusieron un nuevo texto para casi 500 preguntas. Cada lote se puede simular antes de guardarlo, y el texto anterior se conserva. El historial de estudio de la tarjeta no se pierde cuando la pregunta mejora."
+  ],
+  "A nota automática que não deu certo": [
+    "The automatic score that did not work out",
+    "La nota automática que no funcionó"
+  ],
+  "Tentei fazer o sistema corrigir sozinho as minhas respostas escritas. O algoritmo media quantos termos essenciais da resposta oficial apareciam no meu texto, e a ideia era aprovar a partir de 70%.": [
+    "I tried to make the system grade my written answers by itself. The algorithm measured how many essential terms from the official answer appeared in my text, and the idea was to pass at 70% or above.",
+    "Intenté que el sistema corrigiera por sí solo mis respuestas escritas. El algoritmo medía cuántos términos esenciales de la respuesta oficial aparecían en mi texto, y la idea era aprobar a partir del 70 %."
+  ],
+  "Antes de ligar a função, comparei a nota com 23 respostas que eu já tinha avaliado. Nenhuma chegou aos 70%, nem as que estavam certas: a maior nota foi 39,5. Quem explica bem uma ideia com outras palavras usa termos diferentes, e contar palavras não percebe isso.": [
+    "Before turning the feature on, I compared the score with 23 answers I had already graded. None reached 70%, not even the correct ones: the highest score was 39.5. Someone who explains an idea well in other words uses different terms, and counting words does not notice that.",
+    "Antes de activar la función, comparé la nota con 23 respuestas que yo ya había evaluado. Ninguna llegó al 70 %, ni siquiera las correctas: la nota más alta fue 39,5. Quien explica bien una idea con otras palabras usa términos diferentes, y contar palabras no lo percibe."
+  ],
+  "A decisão continuou comigo. A nota virou apenas uma informação no resumo, com os termos que ficaram de fora. Gosto desse resultado porque o teste evitou que uma regra errada mandasse no meu estudo.": [
+    "The decision stayed with me. The score became just a piece of information in the summary, along with the terms I left out. I like this result because the test kept a wrong rule from running my studies.",
+    "La decisión siguió siendo mía. La nota pasó a ser solo un dato en el resumen, con los términos que faltaron. Me gusta este resultado porque la prueba evitó que una regla equivocada mandara en mi estudio."
+  ],
+  "A aplicação é feita em Python com FastAPI, e as páginas são montadas com Jinja2, CSS e JavaScript, sem framework no navegador. Tudo roda no meu computador, sem depender de internet nem de IA para estudar.": [
+    "The application is written in Python with FastAPI, and the pages are built with Jinja2, CSS, and JavaScript, with no browser framework. Everything runs on my computer, and studying does not depend on the internet or AI.",
+    "La aplicación está hecha en Python con FastAPI, y las páginas se construyen con Jinja2, CSS y JavaScript, sin framework en el navegador. Todo se ejecuta en mi computadora, y estudiar no depende de internet ni de IA."
+  ],
+  "O PostgreSQL guarda cartões, sessões, respostas e agendamentos. A resposta, os contadores e a data da próxima revisão são gravados na mesma transação, e enviar a mesma avaliação duas vezes não altera os números. As mudanças no banco são versionadas com Alembic.": [
+    "PostgreSQL stores cards, sessions, answers, and schedules. The answer, the counters, and the next review date are saved in the same transaction, and submitting the same evaluation twice does not change the numbers. Database changes are versioned with Alembic.",
+    "PostgreSQL guarda tarjetas, sesiones, respuestas y programaciones. La respuesta, los contadores y la fecha del próximo repaso se guardan en la misma transacción, y enviar la misma evaluación dos veces no altera los números. Los cambios en la base de datos se versionan con Alembic."
+  ],
+  "As regras de estudo ficam separadas do banco e da interface, o que permite testar o agendamento e o sorteio de forma isolada. São mais de 200 testes, e as decisões importantes estão registradas em ADRs, inclusive a da nota automática que não funcionou.": [
+    "The study rules are separate from the database and the interface, which makes it possible to test scheduling and card selection in isolation. There are more than 200 tests, and the important decisions are recorded in ADRs, including the one about the automatic score that did not work.",
+    "Las reglas de estudio están separadas de la base de datos y de la interfaz, lo que permite probar la programación y el sorteo de forma aislada. Hay más de 200 pruebas, y las decisiones importantes están registradas en ADR, incluida la de la nota automática que no funcionó."
+  ],
+  "O que aprendi com ele": [
+    "What I learned from it",
+    "Lo que aprendí con él"
+  ],
+  "O projeto me ensina duas vezes. A primeira é quando estudo. A segunda é quando preciso transformar um assunto em uma boa pergunta: se não consigo escrever uma resposta clara, é sinal de que ainda não entendi direito.": [
+    "The project teaches me twice. The first time is when I study. The second is when I have to turn a subject into a good question: if I cannot write a clear answer, it is a sign that I have not understood it properly yet.",
+    "El proyecto me enseña dos veces. La primera es cuando estudio. La segunda es cuando tengo que convertir un tema en una buena pregunta: si no logro escribir una respuesta clara, es señal de que todavía no lo entendí bien."
+  ],
+  "Os próximos passos já estão mapeados: filtrar os gargalos com mais detalhe, encontrar perguntas diferentes que cobram a mesma coisa e criar testes que usem a interface no navegador, como eu uso.": [
+    "The next steps are already mapped out: filtering weak spots in more detail, finding different questions that test the same thing, and creating tests that use the interface in the browser the way I do.",
+    "Los próximos pasos ya están definidos: filtrar los puntos débiles con más detalle, encontrar preguntas distintas que evalúan lo mismo y crear pruebas que usen la interfaz en el navegador, como lo hago yo."
   ]
 };

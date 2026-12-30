@@ -162,7 +162,7 @@ Se a porta solicitada estiver ocupada, a prévia escolhe automaticamente a próx
 
 Os relatos profissionais ficam em `projetos/profissionais/`; os pessoais, em `projetos/pessoais/`. Os endereços anteriores dos projetos profissionais redirecionam para as novas páginas.
 
-Edite os cartões pessoais em `personalProjects`, no `profile.js`, e o relato diretamente no HTML correspondente. Foram criadas páginas para robô trader, previsão de cotação de empresas, acompanhamento de carteira de investimentos e agente pessoal com IA local. Os detalhes aguardam preenchimento.
+Edite os cartões pessoais em `personalProjects`, no `profile.js`, e o relato diretamente no HTML correspondente. Foram criadas páginas para robô trader, previsão de cotação de empresas, acompanhamento de carteira de investimentos, agente pessoal com IA local e Memória Técnica. Os detalhes aguardam preenchimento.
 
 
 ## Laboratório / Estudo de Caso e paginação

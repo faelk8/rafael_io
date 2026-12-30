@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#10141c" />
+  <meta name="description"
+    content="Um sistema de estudos que construí para mim. Ele reúne flashcards, repetição espaçada, mapas mentais, trilhas e lições de inglês em um só lugar, e usa o meu histórico de respostas para mostrar onde preciso estudar mais." />
+  <title>Memória Técnica · Rafael Batista</title>
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script src="../../locales/messages.js" defer></script>
+  <script src="../../i18n.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="header wrap">
+    <a class="brand" href="../../index.html">Rafael Batista</a>
+    <nav aria-label="Navegação principal">
+      <a href="../../index.html#sobre">Sobre</a>
+      <a href="../../index.html#projetos">Projetos</a>
+      <a href="../../index.html#formacao">Formação</a>
+      <a href="../../index.html#contato">Contato ↗</a>
+    </nav>
+      <div class="language-switcher" role="group" aria-label="Selecionar idioma" hidden>
+        <button type="button" class="language-button" data-language="pt-BR" lang="pt-BR" aria-label="Português (Brasil)" title="Português (Brasil)" aria-pressed="true" translate="no">
+          <img src="../../assets/flags/br.svg" width="26" height="18" alt="" aria-hidden="true" />
+          <span>BR</span>
+        </button>
+        <button type="button" class="language-button" data-language="en-US" lang="en-US" aria-label="English (United States)" title="English (United States)" aria-pressed="false" translate="no">
+          <img src="../../assets/flags/us.svg" width="26" height="18" alt="" aria-hidden="true" />
+          <span>US</span>
+        </button>
+        <button type="button" class="language-button" data-language="es-ES" lang="es-ES" aria-label="Español (España)" title="Español (España)" aria-pressed="false" translate="no">
+          <img src="../../assets/flags/es.svg" width="26" height="18" alt="" aria-hidden="true" />
+          <span>ES</span>
+        </button>
+      </div>
+
+  </header>
+  <main class="wrap project-page" id="conteudo">
+    <a class="project-back" href="../../index.html#personal-section">← Voltar para os projetos
+      pessoais</a>
+    <article aria-labelledby="project-title">
+      <p class="eyebrow">PROJETO PESSOAL</p>
+      <h1 id="project-title">Memória Técnica</h1>
+      <p class="project-page-intro">Um sistema de estudos que construí para mim. Ele reúne flashcards, repetição espaçada, mapas mentais, trilhas e lições de inglês em um só lugar, e usa o meu histórico de respostas para mostrar onde preciso estudar mais.</p>
+      <div class="tags" aria-label="Tecnologias e técnicas utilizadas">
+        <span class="tag">Python</span>
+        <span class="tag">FastAPI</span>
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">SQLAlchemy</span>
+        <span class="tag">Alembic</span>
+        <span class="tag">Jinja2</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">Repetição espaçada</span>
+        <span class="tag">Flashcards</span>
+        <span class="tag">Mapas mentais</span>
+        <span class="tag">Pytest</span>
+      </div>
+
+      <section class="project-story-section">
+        <h2>Por que criei este projeto</h2>
+        <p>Trabalho com muitas tecnologias ao mesmo tempo, e cada uma tem detalhes que se perdem quando passo algumas semanas sem usar. Ler de novo o mesmo capítulo dá a sensação de que sei o assunto, mas o teste de verdade é outro: conseguir explicar com as minhas palavras, sem olhar a resposta.</p>
+        <p>O Memória Técnica nasceu dessa necessidade. Ele me faz uma pergunta, espera eu tentar responder e só então mostra a explicação. O que eu lembro volta cada vez mais tarde. O que eu esqueço volta no dia seguinte.</p>
+        <p>É um dos projetos de que mais gosto, porque ajuda diretamente nos meus estudos. Também junta duas coisas que faço o tempo todo: aprender e construir sistemas de dados.</p>
+      </section>
+
+      <section class="project-story-section">
+        <h2>O que tem dentro</h2>
+        <p>Em dezembro de 2026, a biblioteca tinha 3.914 cartões aprovados. Cerca de 1.750 são técnicos, divididos em 21 assuntos, e os outros são de inglês.</p>
+        <ul>
+          <li>Engenharia de dados: Spark, dbt, Databricks, Elastic Stack, PostgreSQL e modelagem.</li>
+          <li>Infraestrutura e desenvolvimento: Docker, Kubernetes, Python, Flask, Git e CI/CD.</li>
+          <li>Ciência de dados: estatística, normalização, seleção de variáveis e machine learning.</li>
+        </ul>
+        <p>Um cartão pode ir além de pergunta e resposta. Ele pode trazer uma explicação mais longa, um exemplo, um erro comum com a correção e as fontes. Há também cartões de verdadeiro ou falso e desafios com trechos de código para interpretar.</p>
+      </section>
+
+      <section class="project-story-section">
+        <h2>Como é uma sessão de estudo</h2>
+        <p>Escolho um assunto, ou todos, e uma rodada de 5 a 50 cartões. Posso estudar o que venceu no dia, priorizar cartões novos, revisar meus gargalos ou resolver desafios.</p>
+        <p>Se eu quiser, escrevo a minha resposta antes de revelar a oficial. Quando o texto fica curto demais, a tela avisa e pergunta se quero completar. Depois comparo as duas e marco se lembrei ou não.</p>
+        <p>Ao terminar, um resumo mostra quanto lembrei, o desempenho por assunto, as perguntas que errei e até três tópicos em que devo focar. De cada tópico, um botão já abre a revisão.</p>
+      </section>
+
+      <section class="project-story-section">
+        <h2>Repetição espaçada feita sob medida</h2>
+        <p>O agendamento é um algoritmo próprio e simples. Quando lembro, o intervalo até a próxima revisão é multiplicado por 1,8. Acertando sempre, o mesmo cartão volta depois de 1, 2, 4, 7, 13 e 23 dias, até o limite de 180. Quando esqueço, ele volta para 1 dia.</p>
+        <p>A escolha do próximo cartão é um sorteio com pesos. Têm mais chance de aparecer os cartões que erro com frequência, os atrasados, os que falhei várias vezes seguidas e os que nunca vi. O cálculo da taxa de erro é suavizado, para que um único tropeço não domine o estudo.</p>
+        <p>Eu poderia ter usado o SM-2, um algoritmo conhecido de repetição espaçada. Mas ele pede uma nota graduada para cada resposta, e eu queria decidir só entre lembro e não lembro. Preferi um modelo que consigo explicar em poucas linhas e ajustar quando for preciso.</p>
+      </section>
+
+      <section class="project-story-section">
+        <h2>Mapas mentais e trilhas</h2>
+        <p>Decorar respostas soltas não basta: preciso entender como os assuntos se ligam. Por isso o projeto tem 62 mapas mentais em 15 assuntos, com quase 400 conceitos. Alguns dão a visão geral, outros aprofundam um tema e outros mostram relações entre áreas diferentes.</p>
+        <p>As dez trilhas organizam os conceitos em etapas, cada uma com um objetivo. A partir de um conceito, chego aos pré-requisitos, aos assuntos relacionados e aos cartões para praticar. A trilha mostra o que já estudei, sem prometer que isso significa domínio.</p>
+      </section>
+
+      <section class="project-story-section">
+        <h2>Espaço para o inglês</h2>
+        <p>O inglês ganhou uma área própria, com 57 lições em 10 temas, dos primeiros passos aos tempos verbais, condicionais e vocabulário. A explicação vem em inglês, com avisos em português, e os exercícios são corrigidos na hora. As opções mudam de lugar a cada tentativa, para eu não decorar a posição da resposta.</p>
+        <p>A maior parte dos exercícios vem do AgendaWeb, com o link para a página original em cada um. O uso é só pessoal, e por isso o repositório continua privado. Para as questões que dependiam de uma figura, o projeto gera as próprias ilustrações em SVG.</p>
+      </section>
+
+      <section class="project-story-section">
+        <h2>Cuidar das perguntas também é estudar</h2>
+        <p>Uma pergunta ruim atrapalha mais do que ajuda. Encontrei cartões que falavam de um recurso sem dizer de qual banco de dados, e a resposta mudava conforme a ferramenta. Defini então um critério: a pergunta precisa fazer sentido sozinha, ter uma só interpretação e citar a ferramenta ou a versão quando isso muda a resposta.</p>
+        <p>A revisão foi feita em 41 lotes, que passaram por cerca de 1.800 cartões e propuseram um novo texto para quase 500 perguntas. Cada lote pode ser simulado antes da gravação, e o texto anterior fica guardado. O histórico de estudo do cartão não se perde quando a pergunta melhora.</p>
+      </section>
+
+      <section class="project-story-section">
+        <h2>A nota automática que não deu certo</h2>
+        <p>Tentei fazer o sistema corrigir sozinho as minhas respostas escritas. O algoritmo media quantos termos essenciais da resposta oficial apareciam no meu texto, e a ideia era aprovar a partir de 70%.</p>
+        <p>Antes de ligar a função, comparei a nota com 23 respostas que eu já tinha avaliado. Nenhuma chegou aos 70%, nem as que estavam certas: a maior nota foi 39,5. Quem explica bem uma ideia com outras palavras usa termos diferentes, e contar palavras não percebe isso.</p>
+        <p>A decisão continuou comigo. A nota virou apenas uma informação no resumo, com os termos que ficaram de fora. Gosto desse resultado porque o teste evitou que uma regra errada mandasse no meu estudo.</p>
+      </section>
+
+      <section class="project-story-section">
+        <h2>Como foi construído</h2>
+        <p>A aplicação é feita em Python com FastAPI, e as páginas são montadas com Jinja2, CSS e JavaScript, sem framework no navegador. Tudo roda no meu computador, sem depender de internet nem de IA para estudar.</p>
+        <p>O PostgreSQL guarda cartões, sessões, respostas e agendamentos. A resposta, os contadores e a data da próxima revisão são gravados na mesma transação, e enviar a mesma avaliação duas vezes não altera os números. As mudanças no banco são versionadas com Alembic.</p>
+        <p>As regras de estudo ficam separadas do banco e da interface, o que permite testar o agendamento e o sorteio de forma isolada. São mais de 200 testes, e as decisões importantes estão registradas em ADRs, inclusive a da nota automática que não funcionou.</p>
+      </section>
+
+      <section class="project-story-section">
+        <h2>O que aprendi com ele</h2>
+        <p>O projeto me ensina duas vezes. A primeira é quando estudo. A segunda é quando preciso transformar um assunto em uma boa pergunta: se não consigo escrever uma resposta clara, é sinal de que ainda não entendi direito.</p>
+        <p>Os próximos passos já estão mapeados: filtrar os gargalos com mais detalhe, encontrar perguntas diferentes que cobram a mesma coisa e criar testes que usem a interface no navegador, como eu uso.</p>
+      </section>
+    </article>
+  </main>
+  <footer class="wrap footer">
+    <a class="brand" href="../../index.html">Rafael Batista</a>
+    <span>Rafael Batista</span>
+    <a href="../../index.html#projetos">Todos os projetos ↑</a>
+  </footer>
+</body>
+
+</html>

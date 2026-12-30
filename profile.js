@@ -199,6 +199,20 @@ window.PROFILE = {
       ]
     },
     {
+      "slug": "memoria-tecnica",
+      "name": "Memória Técnica",
+      "description": "O sistema que criei para estudar: flashcards com repetição espaçada, mapas mentais, trilhas e lições de inglês, com um histórico que mostra o que ainda preciso revisar.",
+      "page": "projetos/pessoais/memoria-tecnica.html",
+      "tags": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Repetição espaçada",
+        "Flashcards",
+        "Mapas mentais"
+      ]
+    },
+    {
       "slug": "carteira-investimentos",
       "name": "Acompanhamento de carteira de investimentos",
       "description": "Sistema que utilizo todos os meses para gerir minha carteira, acompanhar sua evolução e analisar novos aportes com dados de mercado, relatórios e dashboards.",
