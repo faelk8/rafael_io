@@ -2145,12 +2145,40 @@ window.SITE_TRANSLATIONS = {
     "It works as my laboratory for studying how language models can take part in real development activities while I keep control over the data, the available tools, and the decisions made by the system.",
     "Funciona como mi laboratorio para estudiar cómo los modelos de lenguaje pueden participar en actividades reales de desarrollo manteniendo el control sobre los datos, las herramientas disponibles y las decisiones que toma el sistema."
   ],
+  "Cloud: Administração de Ambientes em Nuvem": [
+    "Cloud Environment Administration",
+    "Cloud: Administración de Entornos en la Nube"
+  ],
+  "Infraestrutura": [
+    "Infrastructure",
+    "Infraestructura"
+  ],
   "Inteligência Artificial": [
     "Artificial Intelligence",
     "Inteligencia Artificial"
   ],
+  "Terraform na Prática - Especialista em Provisionamento Cloud na GCP": [
+    "Terraform in Practice - Cloud Provisioning Specialist on GCP",
+    "Terraform en la Práctica - Especialista en Aprovisionamiento Cloud en GCP"
+  ],
+  "Terraform na Prática - Especialista em Provisionamento Cloud na AWS": [
+    "Terraform in Practice - Cloud Provisioning Specialist on AWS",
+    "Terraform en la Práctica - Especialista en Aprovisionamiento Cloud en AWS"
+  ],
+  "LLMs Open Source: Do Zero ao Seu Primeiro Modelo Corporativo": [
+    "Open Source LLMs: From Zero to Your First Corporate Model",
+    "LLMs Open Source: De Cero a Tu Primer Modelo Corporativo"
+  ],
+  "SLM: IA Local com Qwen - Reduzindo Custos e Protegendo Dados": [
+    "SLM: Local AI with Qwen - Reducing Costs and Protecting Data",
+    "SLM: IA Local con Qwen - Reduciendo Costes y Protegiendo Datos"
+  ],
   "O resultado": [
     "The result",
     "El resultado"
+  ],
+  "Curso AWS Certified SysOps Administrator": [
+    "AWS Certified SysOps Administrator course",
+    "Curso AWS Certified SysOps Administrator"
   ]
 };

@@ -148,6 +148,34 @@ window.PROFILE = {
         },
       ],
     },
+    {
+      name: 'Cloud: Administração de Ambientes em Nuvem',
+      institution: '4Linux',
+      category: 'Especialização',
+      courses: [
+        'Cloud Services Administrator: AWS, GCP, Azure',
+        'Curso AWS Certified SysOps Administrator',
+        'GCP Cloud Engineer',
+      ],
+    },
+    {
+      name: 'Infraestrutura',
+      institution: '4Linux',
+      category: 'Especialização',
+      courses: [
+        'Terraform na Prática - Especialista em Provisionamento Cloud na GCP',
+        'Terraform na Prática - Especialista em Provisionamento Cloud na AWS',
+      ],
+    },
+    {
+      name: 'Inteligência Artificial',
+      institution: '4Linux',
+      category: 'Especialização',
+      courses: [
+        'LLMs Open Source: Do Zero ao Seu Primeiro Modelo Corporativo',
+        'SLM: IA Local com Qwen - Reduzindo Custos e Protegendo Dados',
+      ],
+    },
   ],
   // Experiências em empresas: não precisam de repositório ou link.
   // Use crases (`) nos textos para escrever vários parágrafos, separados por uma linha vazia.
